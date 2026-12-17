@@ -1,0 +1,29 @@
+﻿item_code,grade,pdf_page,topic,A,B,C,D,correct,item_url
+S031275,4,90,Day and night,Sun orbits Earth,Earth orbits Sun,Earth spins on its axis,Sun spins on its axis,C,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=90
+M031317,4,25,Balance 3 + 8 = □ + 6,17 (sum of all three numbers),11 (sum on the left),7,5,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Math.pdf#page=25
+M031210,4,17,Fraction greater than one half,Three fifths (3/5),Three sixths (3/6),Three eighths (3/8),Three tenths (3/10),A,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Math.pdf#page=17
+M031187,4,16,Add three to a quantity E,3 divided by E,E plus 3,E minus 3,3 times E,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Math.pdf#page=16
+S031311,4,61,Why a released object falls,Magnetism,Gravity,Air resistance,Push from the hand,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=61
+S031273,4,57,Why a metal spoon feels hotter,Metal is always hotter,Metal transfers heat better,Metal conducts electricity better,Metal heats water better,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=57
+S031298,4,58,Hot egg placed in cold water,Water cools and egg warms,Water warms and egg cools,Only the egg cools,Both warm up,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=58
+S031371,4,62,Changes of state requiring heat,Boiling alone,Melting alone,Melting and freezing,Melting and boiling,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=62
+S031001,4,4,Origin of tadpoles,Fish eggs,Mud,Dissolved materials in pond water,Frog eggs,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=4
+S031230,4,5,"Feature of birds, bats and butterflies",Feathers,Hair,Internal skeleton,Wings,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=5
+S031281,4,11,Why birds sit on eggs,Keep eggs in nest,Warm eggs,Shield from wind,Shield from rain,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Science.pdf#page=11
+S032141,8,79,When gravity acts on a parachutist,Free fall only,"Only while falling, with or without chute","Until landing, including in aircraft",At all four stages including on the ground,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=79
+S032158,8,80,Molecules in a heated gas,Grow larger,Move faster,Move slower,Become more numerous,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=80
+S032238,8,82,Why metal rail sections have gaps,Expansion in heat,Expansion in cold,Air cooling,Train vibrations,A,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=82
+S032279,8,85,Why a sealed mountain bottle collapses in a valley,Colder valley,Warmer valley,Lower valley air pressure,Higher valley air pressure,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=85
+S032151,8,119,Main cause of tides,Sun warming oceans,Lunar gravity,Seafloor earthquakes,Wind shifts,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=119
+S032160,8,120,Distinguish planets from moons,Ability to support life,Presence of an atmosphere,What they orbit,Planets always larger,C,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=120
+S032611,8,18,Role of cellular respiration,Supply energy for cell functions,Store sugar,Release oxygen to breathe,Provide CO₂ for photosynthesis,A,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=18
+S032645,8,23,How producers obtain energy,Use sunlight to make food,Take energy from animal hosts,Eat live plants,Decompose dead organisms,A,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=23
+S032024,8,78,Energy sequence in a battery flashlight,Electrical → motion → light,Chemical → motion → light,Chemical → electrical → light,Nuclear → electrical → light,C,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Science.pdf#page=78
+M032094,8,6,Add 4 hundredths and 3 thousandths,0.043,0.1043,0.403,0.43,A,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=6
+M032626,8,9,Prime factors of 36,6 × 6,4 × 9,4 × 3 × 3,2 × 2 × 3 × 3,D,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=9
+M032047,8,29,"Three consecutive integers centered at 2n, summed",6n + 3,6n,6n − 1,6n − 3,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=29
+M032295,8,30,Two balloons each for groups of sizes m and n,2(m + n),2 + (m + n),2m + n,m + 2n,A,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=30
+M032477,8,34,Fixed fare of 25 plus 0.2 per km for n km,25 + 0.2n,25 × 0.2n,0.2(25 + n),0.2 × 25 + n,A,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=34
+M032673,8,37,Bounds for t + 5 when 6 < t < 9,1 to 4,10 to 13,11 to 14,30 to 45,C,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=37
+M032738,8,40,Meaning of xy + 1,x times (y + 1),x times y times 1,x plus y plus 1,"Multiply x by y, then add 1",D,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=40
+M032116,8,71,Square perimeter given area of 144 cm²,12 cm,48 cm,288 cm,576 cm,B,https://nces.ed.gov/timss/pdf/TIMSS2011_G8_Math.pdf#page=71

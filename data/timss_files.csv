@@ -1,0 +1,166 @@
+﻿cycle,grade,system,grade_recorded,file,archive,sha256,file_n,setting
+2003,4,ARM,4,asaarmm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,add9c8ba0ad80db5219cb9367e401e8cf603e199e11d9f8fd37f67cc6b5c1385,5674,Armenia
+2003,4,AUS,4,asaausm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,baee30210447173e80c670cbac2af075ff81fac303b5578f15f205295bc5c79b,4321,Australia
+2003,4,COT,4,asacotm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,f91c28c3e9a5fb703803ba43d0a5ed1b93f80d7a281b5d9022a8d1ef65b23d5b,4362,Ontario (Canada)
+2003,4,CQU,4,asacqum3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,fae34c2e7cdbc518ce7e255ad2c9a2e6465e60e443564e153fc91935bbe9fefc,4350,Quebec (Canada)
+2003,4,ENG,4,asaengm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,2b0dc088cba6062dcd9fa29f43a748745edbbcaa001cfd7510082ebcb31f711d,3585,England
+2003,4,HKG,4,asahkgm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,73fefd599c2891f8100aac5f132ce63d2084dd7b80a75ac9c3a5b8ab676c89de,4608,Hong Kong SAR
+2003,4,HUN,4,asahunm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,d33e41a873454774be869665f91e204cc84727e8848c5993d24916bba83b72aa,3319,Hungary
+2003,4,IRN,4,asairnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,5ec282ed981a7bb91beba2c3e71e8cbf78eceaea40866b4f225e1dec8610d16d,4352,Iran
+2003,4,ITA,4,asaitam3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,7d96a356cced059e5f900ec79d5a5e27c3717db84bd6037447324ad6df7e9965,4282,Italy
+2003,4,JPN,4,asajpnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,9eaa7614c7caca5393fc1dba7d7adf0b37e7b125be25582c85ea2f335f091b4d,4535,Japan
+2003,4,LTU,4,asaltum3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,e9602688d4d6426643c714eff641e12a2ae3fad85730367aafa9da03288cd7e6,4422,Lithuania
+2003,4,MAR,4,asamarm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,f2e159314b349bf754e6fe405542cc25fcd32c1097b1eda645ae57e733631967,4264,Morocco
+2003,4,NLD,4,asanldm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,576cdd640e9d0b4de97d5172ae4970c79f7d07a7a7602a2c8c3f84b83c0fd3c2,2937,Netherlands
+2003,4,NOR,4,asanorm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,00f990ca8ab4a3c1ea3f557ba678dc995ba7b9ecec7522934fa2d3008ef2133a,4342,Norway
+2003,4,NZL,4,asanzlm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,cd1f6fc7d767715fc91c2170a10f829903223209c08583c331c47165f7797c14,4308,New Zealand
+2003,4,RUS,3 & 4,asarusm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,ceb94508c692a7e4f0183c72a725a4b412738c072b55cdd9ea839c3d959d99a2,3963,Russian Federation
+2003,4,SGP,4,asasgpm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,af5e3e2a9921c14b33f7b07e32651ecd52e3018201a8201f8b9458c91b7ba896,6668,Singapore
+2003,4,SVN,3 & 4,asasvnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,b78f975d26d6c3ff7abc5cae60829b3fdbd93ec85b6604d406f9cb1a4d3c9b5b,3126,Slovenia
+2003,4,TUN,4,asatunm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,f8b99daaddd56c72bc9bc6353a25bf34dfcbe57ad45e29778e4dcb33fff8a8ba,4334,Tunisia
+2003,4,TWN,4,asatwnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,d23d4f98e2f52fd3121dcc399e6de87842027307e48b9a38be8326bff5bd1946,4661,Chinese Taipei
+2003,4,USA,4,asausam3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,677b6e8b348e94027671189b71172eafbd1849b78b96e5301a77f7ac93c85243,9829,United States
+2003,4,YEM,4,asayemm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,2c811a1b715c77a2cd28d5ab1d97780bc4b0bc88d27798c82766c4afeaba774a,4205,Yemen
+2007,4,ARM,4,asaarmm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,af4bab73d1c1d5ae8fed1c08bc5ffce839875b9c684a8086d934d277097f2f09,4079,Armenia
+2007,4,AUS,4,asaausm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,d32c1ca6f55fa9d4a353c829fabc3b3d62bac4f4f8de198701bf09f59556aa50,4108,Australia
+2007,4,COT,4,asacotm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,f1de51743715baec180cf5189c2c34ef99008142d0fd799f98274373e0b3aa8f,3496,Ontario (Canada)
+2007,4,CQU,4,asacqum4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,d273cf78939522f11b6e4a60594c301529729cd6a8bd7b41f8a56ae931578d53,3885,Quebec (Canada)
+2007,4,ENG,4,asaengm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,142f886bd747a7b7cf9a7062ca5a0f9b385e7c019a2234a0413e256d57850214,4316,England
+2007,4,HKG,4,asahkgm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,97f3374d76ccb8e79157b9e9419f7b7e536bbaefebce66b38984f723d00f664c,3791,Hong Kong SAR
+2007,4,HUN,4,asahunm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,bcc0e24c870b3fe5c1f9f3f957de2dfd99d02fa02bd057bcc05e838435fb434a,4048,Hungary
+2007,4,IRN,4,asairnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,0d7d6e4b013b8e749af404fbe0018f15be96428b8726f15a1720e0f124b38992,3833,Iran
+2007,4,ITA,4,asaitam4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,4c55d430b41429c71180ddc390fe693f78f60206c74d437cb2699d0c7f2dd2d1,4470,Italy
+2007,4,JPN,4,asajpnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_1.zip,09931030c48af96a907097b8e3cfa7b477e80940371a36eb05a2d9ba865e9389,4487,Japan
+2007,4,LTU,4,asaltum4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,ad2feef11a6d9c2a4f2a3a4fcec5272aefd94adbb712a385aa6b8f28cd734712,3980,Lithuania
+2007,4,MAR,4,asamarm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,784dc14b2b181f1428dedb0ae304076c35d3f12406d0ae3e4bd91041bfbd525f,3894,Morocco
+2007,4,NLD,4,asanldm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,71db948d8ab162d1761571ffb52017f94fb1b1643888ae916053ad69e14d8567,3349,Netherlands
+2007,4,NOR,4,asanorm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,bd7b927a062692958c7c83fc58914a27d38cec87d3c7ac93b51e5f5e54747145,4108,Norway
+2007,4,NZL,4,asanzlm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,8955f53a9848c28a16fee57c1bb14efbeac7403b49c450fdfc9d21fccd0ff311,4940,New Zealand
+2007,4,RUS,4,asarusm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,0e9826e83d884b1fd3af2d600263f33cab8ca90b9293ab852eea77840988293a,4464,Russian Federation
+2007,4,SGP,4,asasgpm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,4524d5bc43a4aa0f88156d145742d9ea394775fd60f42bfe97d3696355e29ed3,5041,Singapore
+2007,4,SVN,4,asasvnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,1c864dca20c8d1795b9d83e4360a208ab1312fae8045291cfc7af8d7e7c7b69c,4351,Slovenia
+2007,4,TUN,4,asatunm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,43dd2c4d6b7463f936ee69e81249eaaf4d7b554c719e45c7528c9a6faed8eca7,4134,Tunisia
+2007,4,TWN,4,asatwnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,d10677638ca206c2687aa25e36b0106581b1d56c403be2c10c331d929cfd31fc,4131,Chinese Taipei
+2007,4,USA,4,asausam4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,31c4e1b144d736451a1a7aaadf048df2d5d1536a56c8c68c9ed4fb9310f960c6,7896,United States
+2007,4,YEM,4,asayemm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G4_2.zip,18df9f8b73a1232495f42abfd9532071888859cb7c18fbf3af8c8094d17e5fc5,5811,Yemen
+2011,4,ARM,4,asaarmm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt1.zip,280bb07e1c8ca86f304adb56240d2f5f5c465297eadc758d3286bd7c335842e3,5146,Armenia
+2011,4,AUS,4,asaausm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt1.zip,11df19bf860bbf264bb32f7398961090ea3edadca468a243aab29cdcd141fa3b,6146,Australia
+2011,4,COT,4,asacotm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt1.zip,0d6dab15c6ae6942122e039a4f2870a01ce18c86f5293f0184ea1c7c9ab2e211,4570,Ontario (Canada)
+2011,4,CQU,4,asacqum5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt1.zip,3fa402bccc4c346b7707a0aa3b35f91f6311e00da657ed2bf20604b02958f595,4235,Quebec (Canada)
+2011,4,ENG,5,asaengm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt1.zip,c6ca169dd5b448d618e2459a86e6d31060cf0850f11ef7df4b051664f242c5bb,3397,England
+2011,4,HKG,4,asahkgm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,a5313e88f0d5438797aa35db78cfaa6be162803eb33bc6b82b2c478668d488ab,3957,Hong Kong SAR
+2011,4,HUN,4,asahunm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,e783ed847ea2763159885a4bc7cebd35412b190a33eeba626e50e4834571122c,5204,Hungary
+2011,4,IRN,4,asairnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,1d6ab630a1cf7d0b2490f7f82bb23af351d8a5b07b174f20f8f7aa433d486309,5760,Iran
+2011,4,ITA,4,asaitam5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,172da51cceef932339243ed2e4d0c198168990d542f4d27f35b12bd7dbe01c9a,4200,Italy
+2011,4,JPN,4,asajpnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,17986152f63bd53ed8d672350a1ba0d534f523b5ec8b4ec68a0bb8d5a582605a,4411,Japan
+2011,4,LTU,4,asaltum5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,69d296cf06727ad0a9e816056a45d5f6e0f61d1a5005e68366f4793db166f062,4688,Lithuania
+2011,4,MAR,4,asamarm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,60bfe3fd7947dc43487d5082483ebd5d01ab2f7f53290eef63ccfbd171f3ae7f,7841,Morocco
+2011,4,NLD,4,asanldm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,f0e937b665c96abb6eda3507f4018e5d126fa0fb2924999d468e00da50d96a51,3229,Netherlands
+2011,4,NOR,4,asanorm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,376098f14d6d8122d1321a0977356972ddb341a4af0b1423ba281c7db68b3c15,3121,Norway
+2011,4,NZL,5,asanzlm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt2.zip,dc1c6b79058ab6c4c8b888579e7c86c7f9be2538901fd72d3766b6fcb043100e,5572,New Zealand
+2011,4,RUS,4,asarusm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,50987ee1cdae7c5fc19d3a6d672ad07402065517caa54a6128e58e8b2dde3a1f,4467,Russian Federation
+2011,4,SGP,4,asasgpm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,fc78826fe31c21c4b67a59be93019a7a0eb312588829132ab8edad59b791eaaf,6368,Singapore
+2011,4,SVN,4,asasvnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,b48d35163a711b37b68d0c959ead2443f71b752dc8ea890aa323b89a26bde6d2,4492,Slovenia
+2011,4,TUN,4,asatunm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,14f54f77df78096992893691525fbca77bbfcbfb277ce4047c27ab1a8cd1bae6,4912,Tunisia
+2011,4,TWN,4,asatwnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,90f1cb0bdd7b754cb0bf2e7565e71d83446cf74539aa82d627c57d7594ceef21,4284,Chinese Taipei
+2011,4,USA,4,asausam5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,a8366621a6297ee972602fac4917d91a658c1d189c19c6920524566b63034673,12569,United States
+2011,4,YEM,4,asayemm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G4_SPSSData_pt3.zip,d1038c9f4be668baef06d7aa84e97d0022a34cebdb06bc3442719ce03cd3f661,8058,Yemen
+2003,8,ARM,8,bsaarmm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,d46f7711b41213c718fa148c188bc53b1a4b09ea239bfadef0217fce558f6b77,5726,Armenia
+2003,8,AUS,8,bsaausm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,75da6813894dd0d8e3930a1a112b175c425c1f09ef65606b28ca222d44fc5658,4791,Australia
+2003,8,BHR,8,bsabhrm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,81a2c16b0c6397eab94aa267b600bec920be002f98396a07400917fd5b8b0ecb,4199,Bahrain
+2003,8,BWA,8,bsabwam3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,764f507d4e62184af282fea29d3196a31b60ad3b6194d826132b402d692458dc,5150,Botswana
+2003,8,COT,8,bsacotm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,b74b838f14f3f8bdd00a99011834fe9d94e28c4d17dea0e6b2c1745c156274f1,4217,Ontario (Canada)
+2003,8,CQU,8,bsacqum3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,59c8256581001e1054a2ddbbc86c6f5487fff56c46751b5d503eedaad873240a,4411,Quebec (Canada)
+2003,8,ENG,8,bsaengm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,51e3b5dab201d900837e2726308ebf950d06772433174a5c65c391633bc203a3,2830,England
+2003,8,GHA,8,bsagham3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,c07c70b4d88ec7bb130593cd20bf24aa6f255f8e9062e8572ee5ee9815fb0aca,5100,Ghana
+2003,8,HKG,8,bsahkgm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,267fc3d4edd00e5bd39b2bf7d01cdb12d3a0f86cbaae621b57ac1d2006b1994c,4972,Hong Kong SAR
+2003,8,HUN,8,bsahunm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,fd97d0a004efb958f36c335d33c92fdec52ab5ad748576f5872e45bd9b1dbe2a,3302,Hungary
+2003,8,IDN,8,bsaidnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,d4009798aaf719ab92758a0a68fce101efe6c38234dab6156045fb19a4d089f9,5762,Indonesia
+2003,8,IRN,8,bsairnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,9707225f572c1c2ff7054055ebab68b41669fa1142eae2cc6ccc62245c6f3623,4942,Iran
+2003,8,ISR,8,bsaisrm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,8415f1897da6a1cc483e6cee6e3c8040877ab43bd01e697bc446072e425ed085,4318,Israel
+2003,8,ITA,8,bsaitam3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,3af356d580ba83cb41ed387a5d045b466b5a31f1f443348027fd5126865ff22d,4278,Italy
+2003,8,JOR,8,bsajorm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,7d05032df0c2d871622da2f9fb89351635ff1ae7e5f6b7d8550d30b7780a61f4,4489,Jordan
+2003,8,JPN,8,bsajpnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,f96c99052fc5b84f1e9a16e8260134f8c2e94b5504bb0cb975cfd76f7642d913,4856,Japan
+2003,8,KOR,8,bsakorm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,60dd900fd29cbf10e10d1d3660c3b00784476abad6539adacd1ed61f71653b18,5309,Republic of Korea
+2003,8,LBN,8,bsalbnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,cc653797da3817c9c4ca81b99cfff2f8e94aa062e3926a4a4f34b09e3321a966,3814,Lebanon
+2003,8,LTU,8,bsaltum3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_1.zip,f26857c5533f38d20162d4c61a3737b152b3ba98dd9adcbf6ce8220e014e5366,4964,Lithuania
+2003,8,MAR,8,bsamarm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,48f4b5b33cc63fb3e623898d738ded6c47bab72640703d721f9d43f42db9850a,2943,Morocco
+2003,8,MYS,8,bsamysm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,f82c3d51d0a0a15ba01d655f8fae2a2da4cbaa373cf5b3a59a7ff57e3a34bd96,5314,Malaysia
+2003,8,NOR,8,bsanorm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,2788ef30516ce47b482e8ae269223a4dd86b432f6fcb0fd0f937cf18c041634a,4133,Norway
+2003,8,PSE,8,bsapsem3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,5def18de354e554ead8a9ead360d6a26bcf44f71f902ecd7ee43f3c72e195b35,5357,Palestinian National Authority
+2003,8,ROM,8,bsaromm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,07e73d67f67b1334df15e6b5bbc344225e45900dcfb5ed23d64e50210d73c4ce,4104,Romania
+2003,8,RUS,8,bsarusm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,031a3ec85b6265e4154dfca7e140c07e4e0ffc2e5ddc902e57cc593893949a22,4667,Russian Federation
+2003,8,SAU,8,bsasaum3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,8182f9f12f4f1dc916f83198740b06085f54c2b406e19493e4c71843a00bfe8d,4295,Saudi Arabia
+2003,8,SGP,8,bsasgpm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,4808f4db79d6be9b8273d62f382e269a4579dff974c3fad99fafcefb7da1cbbf,6018,Singapore
+2003,8,SVN,7 & 8,bsasvnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,a9519d681263c9e03914a2561d5ec45c2fc1a12d794e13dcc09bd474872a6828,3578,Slovenia
+2003,8,SWE,8,bsaswem3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,2f681cbcaf55d21b30e4f41a5cae0cfecbadce0d36253d2549215b85fa41f350,4256,Sweden
+2003,8,SYR,8,bsasyrm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,ab7f8d0421466c6d0831a0e7e574c6bd4d9954517f76fb629f2df4b01c5562d7,4895,Syrian Arab Republic
+2003,8,TUN,8,bsatunm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,3fd286cd326e69eb86b818790f0ee5b0c65789a67d624eda0f8c2769779f8569,4931,Tunisia
+2003,8,TWN,8,bsatwnm3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,b6ac90cf29947dfa3a6794ab8897e94931efeaa26993331e683e374946303479,5379,Chinese Taipei
+2003,8,USA,8,bsausam3.sav,https://timssandpirls.bc.edu/timss2003i/PDF/t03_spss_2.zip,0f0f650e7e93429b2213c612494a18c4072c7de0fc1a0dbd5241048ede5eaa36,8912,United States
+2007,8,ARM,8,bsaarmm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,da5d9de2f78f2b15a08ca3e49197208fe1a870bc2d7c329b967dfc5b1474d7e6,4689,Armenia
+2007,8,AUS,8,bsaausm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,3b9d1a028c6fbcc47a7107395b954e9a2e6cc4684eef10bfc82849336d688cbb,4069,Australia
+2007,8,BHR,8,bsabhrm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,7df6fc6d58b2b458a76e6785d648c80ba409e41879aef0fd93538e6909ed06b4,4230,Bahrain
+2007,8,BWA,8,bsabwam4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,b0e884776213f661184517b6b05f54ef6fa30961962c1ab980dddb10b1cb8c57,4208,Botswana
+2007,8,COT,8,bsacotm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,44167d84b06d2250a1d4cd609f5c9b91e8a976d389d5629b5ba99a65d2a42310,3448,Ontario (Canada)
+2007,8,CQU,8,bsacqum4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,8d4146b8c50453a9ab8f33ca293ed8d06ba917491a2584ede86c92ff73f3e191,3956,Quebec (Canada)
+2007,8,ENG,8,bsaengm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,99a6ee20cca3416d7213944b353f8ec038231989d6422bd5f6df3e904504e8ec,4025,England
+2007,8,GHA,8,bsagham4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_1.zip,2e37b2c0f62022a70d09b8eccf56bea4d0c25c72242f90a0c06d8521f827a51d,5294,Ghana
+2007,8,HKG,8,bsahkgm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,4f4c44c4345dc32da5415c40e9acf21e9bf139a3dac7686fa7ac1ea506339d09,3470,Hong Kong SAR
+2007,8,HUN,8,bsahunm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,87867081db2207dfd7d0f163616e29ac0b96268acb693beec51639c73f0bb882,4111,Hungary
+2007,8,IDN,8,bsaidnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,c6ba7db1b431156394113dd8dc7c4b7a70c777c570cff3122e2370b8b1ce9f81,4203,Indonesia
+2007,8,IRN,8,bsairnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,e47106499969497c30267f686c03ddb3220c46141147e627be8c93c4dd9dc6b6,3981,Iran
+2007,8,ISR,8,bsaisrm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,372ef7473eb8b74bc35a9b44c780fc7bf23c3e21c437d93599a26afe7ea83b0d,3294,Israel
+2007,8,ITA,8,bsaitam4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,58926f3cd8a15cfad577b00ab595f6ad3a7fd151737772d4ec538afb4243ddd5,4408,Italy
+2007,8,JOR,8,bsajorm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,29a4552435e3a53fab8c224fedf5667b6bc27701a739da26bf3d3a8faba959fc,5251,Jordan
+2007,8,JPN,8,bsajpnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,972460b419fbdaec3ec3ffd826ea401202c16c74d169ac4ad36aff95b989060e,4312,Japan
+2007,8,KOR,8,bsakorm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,ddc4013028f03fe29455a41b958b8deb890bcc5b1306314c24229dff6395e1a8,4240,Republic of Korea
+2007,8,LBN,8,bsalbnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,b050678ebc77f0110f17a03e5145c318d3983a9895141ea185faede2ca922dbf,3786,Lebanon
+2007,8,LTU,8,bsaltum4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,905dad3eb178d01763a56283e404af4e24285fed43dcbe28e2533bf9c6f014e4,3991,Lithuania
+2007,8,MAR,8,bsamarm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,822c17554944f890b2eabe3b06f9fe6f85ab0395d2cf09cd2d2621b758c73cd0,3060,Morocco
+2007,8,MYS,8,bsamysm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,904c9a0e3f9b118245d528a2b06b8643b0d3612dbc2b536b87428d4fd31542cc,4466,Malaysia
+2007,8,NOR,8,bsanorm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,5cc428e3b2106d5effdaacaef93b63206d314740b6d9cdcdbe376a6bf41f48ce,4627,Norway
+2007,8,PSE,8,bsapsem4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_2.zip,3de30fc283b17fbb044f2450ed705efe9dc97545441a2d42f1e63b18f66958cf,4378,Palestinian National Authority
+2007,8,ROM,8,bsaromm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,9a7366f6ab29bfdd45f5c5def2740fda55868d99c6a633e64d3b8533228dbe9a,4198,Romania
+2007,8,RUS,8,bsarusm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,f02841ff1125e3ef10c47bc161833346959a35d11d8784951987587d4b0c7516,4472,Russian Federation
+2007,8,SAU,8,bsasaum4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,625f9f8c289aa76e1d1fe94012955036aed5075525885e06efb706a65a51b1af,4243,Saudi Arabia
+2007,8,SGP,8,bsasgpm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,bf668382d8564fea3aa7c091d15c72e65058b680c70e37daa887caf5c61f33a1,4599,Singapore
+2007,8,SVN,8,bsasvnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,e6da97ac4b114ed8cebb3a2322e2078d581ff39b473580400635457c1b68dba0,4043,Slovenia
+2007,8,SWE,8,bsaswem4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,2a1a715a8b8302ce56f3223ca42d3496bffffdad8f9490eb7338560084d8f547,5215,Sweden
+2007,8,SYR,8,bsasyrm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,bff5da17e89531e73da1d0b815fd3cf1af49fb84860cfb1ea460c0cedb969c64,4650,Syrian Arab Republic
+2007,8,TUN,8,bsatunm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,62cce074115cbe25406e7f66662457650fabd4a6ccdd01b5816901c18efc38a3,4080,Tunisia
+2007,8,TWN,8,bsatwnm4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,bc31331df08ab91ee7a0f910b314f4672a41feb919e64db217f42810833a7d6f,4046,Chinese Taipei
+2007,8,USA,8,bsausam4.sav,https://timssandpirls.bc.edu/timss2007/PDF/T07_SPSS_G8_3.zip,5f0f2b75c00cbd239132e68e9ed5243cc44fa4d1d8dd4ece6ef099564cddfe7c,7377,United States
+2011,8,ARM,9,bsaarmm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,ba812d11cfb1a7861f6595e57007f7402619d930a8a22ca51a56affb8d9401f2,5846,Armenia
+2011,8,AUS,8,bsaausm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,771eebd2c8cf5a8a63450b3ae7dddab16582add085855a6214c7e16b185c3eb0,7556,Australia
+2011,8,BHR,8,bsabhrm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,65daf13cc99c3e1e3f5ce8a7f3d8d98f0ce4f491a25afc2ff5434d75acb3a25b,4640,Bahrain
+2011,8,BWA,9,bsabwam5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,d1a3bc945c7e406b8f58579345e5e54b02fc5e67ee4430701e57e43c301fe3fb,5400,Botswana
+2011,8,COT,8,bsacotm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,163f99c4f8518d914d9a56ff77e9d69d5d2bdfdab76252b38880581c144e140b,4756,Ontario (Canada)
+2011,8,CQU,8,bsacqum5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,5054fc4e66a8f1cfde66dfa247023e36ad3e88b62e508e0711d0b737afc2f3cf,6149,Quebec (Canada)
+2011,8,ENG,9,bsaengm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt1.zip,faef47d0a2c7aa811f3eb8bb4903d67008b08fd57af0d3acfffb2b203cbc0c72,3842,England
+2011,8,GHA,8,bsagham5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,e4cf4866c1a80ecc01ed8191b61150f9f4211fa38d29a03c8bac771e481513fb,7323,Ghana
+2011,8,HKG,8,bsahkgm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,6190e6fac56bd2ad7d22ceba3cf74eebe162d16ccd90693139106db48a28c34b,4015,Hong Kong SAR
+2011,8,HUN,8,bsahunm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,b98f39b0d9663d62208e82e2d432980cd80d60a80817094a107801ea625d1688,5178,Hungary
+2011,8,IDN,8,bsaidnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,ac9ba1f3a51687713db43b78205633e5c77a4a65b368b4cb98a36eba27dd63cf,5795,Indonesia
+2011,8,IRN,8,bsairnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,736f6df107a73fcdc1e54c88f49da156a83f8471970e43368f1e3f36126c3054,6029,Iran
+2011,8,ISR,8,bsaisrm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,f0ba7e068276e240f05e2a10cca52ac24cef1b96f4646980fe8a4b84bf4429c2,4699,Israel
+2011,8,ITA,8,bsaitam5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,b3c4a32640dfe649fd002c6c874b8926a763b53295fa277d0db7ff9e220bb8ee,3979,Italy
+2011,8,JOR,8,bsajorm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,c2b921beb428eaacb100aa108bcddcb422499671c6f62dc0cf83ecae7482309c,7694,Jordan
+2011,8,JPN,8,bsajpnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,6c72c5d2d2e28d5e46126c8494a0cce4c9e1cc7ecf9d4864826ff6998ca3324b,4414,Japan
+2011,8,KOR,8,bsakorm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt2.zip,38858239bffcd265d0fa8406b2b85cc1b23246986d7caed6a904c58dd1edf8c7,5166,Republic of Korea
+2011,8,LBN,8,bsalbnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,797808ab7cd0425472378977ebd619369d5e1685b601cdd73ac96365658a83ae,3974,Lebanon
+2011,8,LTU,8,bsaltum5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,cd1508fbb1396e122108dd9fd4aaf14938a917e350bc09207fbe5d6f33f879d5,4747,Lithuania
+2011,8,MAR,8,bsamarm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,3cc74c196a92a01d041144156ccc87a3fb795e9fb52d11e7fa27ff172bb6268f,8986,Morocco
+2011,8,MYS,8,bsamysm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,c91e9c2e02bd0e4a656a4e3a465fe39c8f9546ceb3c32a8d6bf4b13bc18eb69f,5733,Malaysia
+2011,8,NOR,8,bsanorm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,b0abaa6726685a3f67c49af721294dbbadd48582b8ae7ef350586de770ea6b87,3862,Norway
+2011,8,PSE,8,bsapsem5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,ba89be4ed696283925fe74373d683cbca78abed3982787dc7834b7aa9157a0de,7812,Palestinian National Authority
+2011,8,ROM,8,bsaromm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,696ef92128aad06d00725e4a3de6b2499e0054b1eb795c93ddabf248e4e3a291,5523,Romania
+2011,8,RUS,8,bsarusm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,9f1c63f900c76521f6269e121092d9e1b5e56984a28b52caa8521a557ef82b52,4893,Russian Federation
+2011,8,SAU,8,bsasaum5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt3.zip,83f49bc9b7838e684f58379585c268b6bd1274c7e4eaf3e9d4cf9358ece9f4ea,4344,Saudi Arabia
+2011,8,SGP,8,bsasgpm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,926cbf8cb064fbe87bfdd76217f92bfe682d0d7a5d53bb23adf670cc88ccb573,5927,Singapore
+2011,8,SVN,8,bsasvnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,990df8fa652b4eee3efa1e4daacf4013c746c2f147f59974aca9eefcc247ba7c,4415,Slovenia
+2011,8,SWE,8,bsaswem5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,d26f3fe736b297aecf66b4ed776ce79ae08aa74b4aabfc1f761e6b75e50ce86b,5573,Sweden
+2011,8,SYR,8,bsasyrm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,247d002260a4102cee3ce81141018f7b8ca0c7635cdc8954df8935166c037e72,4413,Syrian Arab Republic
+2011,8,TUN,8,bsatunm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,3991a45e79fd6d7f0859fbdd7565d7588a14b22613263459116f9b80a9c20bc6,5128,Tunisia
+2011,8,TWN,8,bsatwnm5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,fd417d64a96d4378713c7f29908a27a0ef831fd8a0ab0e0117f68542289c0f0f,5042,Chinese Taipei
+2011,8,USA,8,bsausam5.sav,https://isc.bc.edu/timss2011/downloads/T11_G8_SPSSData_pt4.zip,98779865ed6936652c16972ac560dc4bbc08c771e2f272cb485a0dfd3978f272,10477,United States

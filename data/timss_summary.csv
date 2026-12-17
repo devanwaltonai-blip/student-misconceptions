@@ -1,0 +1,85 @@
+﻿item_code,grade,topic,subset,systems,same_throughout,middle_differs,different_endpoints,same_throughout_pct,changed_endpoints_in
+S031275,4,Day and night,all,22,18,3,1,81.82,NLD
+S031275,4,Day and night,unflagged,13,12,0,1,92.31,NLD
+S031275,4,Day and night,unflagged with separated ranks,10,10,0,0,100.0,
+M031317,4,Balance 3 + 8 = □ + 6,all,22,19,1,2,86.36,ARM / LTU
+M031317,4,Balance 3 + 8 = □ + 6,unflagged,15,13,1,1,86.67,LTU
+M031317,4,Balance 3 + 8 = □ + 6,unflagged with separated ranks,11,11,0,0,100.0,
+M031210,4,Fraction greater than one half,all,22,21,1,0,95.45,
+M031210,4,Fraction greater than one half,unflagged,14,13,1,0,92.86,
+M031210,4,Fraction greater than one half,unflagged with separated ranks,10,10,0,0,100.0,
+M031187,4,Add three to a quantity E,all,22,15,2,5,68.18,MAR / NOR / SGP / USA / YEM
+M031187,4,Add three to a quantity E,unflagged,10,8,0,2,80.0,SGP / USA
+M031187,4,Add three to a quantity E,unflagged with separated ranks,2,2,0,0,100.0,
+S031311,4,Why a released object falls,all,22,10,4,8,45.45,COT / ENG / HKG / JPN / MAR / NLD / NOR / SGP
+S031311,4,Why a released object falls,unflagged,14,6,2,6,42.86,COT / HKG / JPN / NLD / NOR / SGP
+S031311,4,Why a released object falls,unflagged with separated ranks,2,2,0,0,100.0,
+S031273,4,Why a metal spoon feels hotter,all,22,12,4,6,54.55,COT / ENG / HKG / IRN / MAR / YEM
+S031273,4,Why a metal spoon feels hotter,unflagged,14,8,3,3,57.14,COT / HKG / IRN
+S031273,4,Why a metal spoon feels hotter,unflagged with separated ranks,5,5,0,0,100.0,
+S031298,4,Hot egg placed in cold water,all,22,19,0,3,86.36,HKG / MAR / SVN
+S031298,4,Hot egg placed in cold water,unflagged,13,12,0,1,92.31,HKG
+S031298,4,Hot egg placed in cold water,unflagged with separated ranks,9,9,0,0,100.0,
+S031371,4,Changes of state requiring heat,all,22,22,0,0,100.0,
+S031371,4,Changes of state requiring heat,unflagged,12,12,0,0,100.0,
+S031371,4,Changes of state requiring heat,unflagged with separated ranks,8,8,0,0,100.0,
+S031001,4,Origin of tadpoles,all,22,21,0,1,95.45,YEM
+S031001,4,Origin of tadpoles,unflagged,13,13,0,0,100.0,
+S031001,4,Origin of tadpoles,unflagged with separated ranks,7,7,0,0,100.0,
+S031230,4,"Feature of birds, bats and butterflies",all,22,15,0,7,68.18,ARM / COT / IRN / NOR / SGP / SVN / YEM
+S031230,4,"Feature of birds, bats and butterflies",unflagged,15,10,0,5,66.67,ARM / COT / IRN / NOR / SGP
+S031230,4,"Feature of birds, bats and butterflies",unflagged with separated ranks,6,6,0,0,100.0,
+S031281,4,Why birds sit on eggs,all,22,14,2,6,63.64,AUS / COT / ENG / NOR / USA / YEM
+S031281,4,Why birds sit on eggs,unflagged,14,10,0,4,71.43,AUS / COT / NOR / USA
+S031281,4,Why birds sit on eggs,unflagged with separated ranks,1,1,0,0,100.0,
+S032141,8,When gravity acts on a parachutist,all,30,30,0,0,100.0,
+S032141,8,When gravity acts on a parachutist,unflagged,27,27,0,0,100.0,
+S032141,8,When gravity acts on a parachutist,unflagged with separated ranks,27,27,0,0,100.0,
+S032158,8,Molecules in a heated gas,all,33,24,4,5,72.73,CQU / JOR / NOR / PSE / SWE
+S032158,8,Molecules in a heated gas,unflagged,28,21,2,5,75.0,CQU / JOR / NOR / PSE / SWE
+S032158,8,Molecules in a heated gas,unflagged with separated ranks,6,6,0,0,100.0,
+S032238,8,Why metal rail sections have gaps,all,33,22,1,10,66.67,BHR / BWA / HUN / JOR / KOR / MAR / RUS / SAU / SYR / USA
+S032238,8,Why metal rail sections have gaps,unflagged,28,18,1,9,64.29,BHR / HUN / JOR / KOR / MAR / RUS / SAU / SYR / USA
+S032238,8,Why metal rail sections have gaps,unflagged with separated ranks,4,4,0,0,100.0,
+S032279,8,Why a sealed mountain bottle collapses in a valley,all,33,31,0,2,93.94,BHR / SAU
+S032279,8,Why a sealed mountain bottle collapses in a valley,unflagged,29,27,0,2,93.1,BHR / SAU
+S032279,8,Why a sealed mountain bottle collapses in a valley,unflagged with separated ranks,20,20,0,0,100.0,
+S032151,8,Main cause of tides,all,32,17,2,13,53.12,ARM / COT / CQU / HUN / IRN / ITA / KOR / LBN / PSE / ROM / SGP / TWN / USA
+S032151,8,Main cause of tides,unflagged,28,15,2,11,53.57,COT / CQU / HUN / IRN / ITA / KOR / PSE / ROM / SGP / TWN / USA
+S032151,8,Main cause of tides,unflagged with separated ranks,10,7,0,3,70.0,CQU / SGP / USA
+S032160,8,Distinguish planets from moons,all,33,24,4,5,72.73,ARM / BWA / GHA / ROM / SAU
+S032160,8,Distinguish planets from moons,unflagged,29,22,4,3,75.86,GHA / ROM / SAU
+S032160,8,Distinguish planets from moons,unflagged with separated ranks,9,9,0,0,100.0,
+S032611,8,Role of cellular respiration,all,33,31,1,1,93.94,JPN
+S032611,8,Role of cellular respiration,unflagged,27,25,1,1,92.59,JPN
+S032611,8,Role of cellular respiration,unflagged with separated ranks,17,17,0,0,100.0,
+S032645,8,How producers obtain energy,all,33,22,2,9,66.67,AUS / COT / CQU / HUN / MYS / ROM / RUS / SGP / TUN
+S032645,8,How producers obtain energy,unflagged,28,18,2,8,64.29,AUS / COT / CQU / HUN / MYS / ROM / RUS / SGP
+S032645,8,How producers obtain energy,unflagged with separated ranks,10,10,0,0,100.0,
+S032024,8,Energy sequence in a battery flashlight,all,32,31,0,1,96.88,MYS
+S032024,8,Energy sequence in a battery flashlight,unflagged,28,27,0,1,96.43,MYS
+S032024,8,Energy sequence in a battery flashlight,unflagged with separated ranks,26,26,0,0,100.0,
+M032094,8,Add 4 hundredths and 3 thousandths,all,33,24,3,6,72.73,HKG / JPN / KOR / LBN / ROM / TWN
+M032094,8,Add 4 hundredths and 3 thousandths,unflagged,29,20,3,6,68.97,HKG / JPN / KOR / LBN / ROM / TWN
+M032094,8,Add 4 hundredths and 3 thousandths,unflagged with separated ranks,11,11,0,0,100.0,
+M032626,8,Prime factors of 36,all,33,33,0,0,100.0,
+M032626,8,Prime factors of 36,unflagged,27,27,0,0,100.0,
+M032626,8,Prime factors of 36,unflagged with separated ranks,25,25,0,0,100.0,
+M032047,8,"Three consecutive integers centered at 2n, summed",all,32,29,0,3,90.62,IDN / MYS / NOR
+M032047,8,"Three consecutive integers centered at 2n, summed",unflagged,22,20,0,2,90.91,IDN / MYS
+M032047,8,"Three consecutive integers centered at 2n, summed",unflagged with separated ranks,12,12,0,0,100.0,
+M032295,8,Two balloons each for groups of sizes m and n,all,32,30,1,1,93.75,HKG
+M032295,8,Two balloons each for groups of sizes m and n,unflagged,28,26,1,1,92.86,HKG
+M032295,8,Two balloons each for groups of sizes m and n,unflagged with separated ranks,21,21,0,0,100.0,
+M032477,8,Fixed fare of 25 plus 0.2 per km for n km,all,32,28,1,3,87.5,BHR / MAR / SAU
+M032477,8,Fixed fare of 25 plus 0.2 per km for n km,unflagged,27,23,1,3,85.19,BHR / MAR / SAU
+M032477,8,Fixed fare of 25 plus 0.2 per km for n km,unflagged with separated ranks,16,16,0,0,100.0,
+M032673,8,Bounds for t + 5 when 6 < t < 9,all,32,26,2,4,81.25,ARM / IRN / ISR / ROM
+M032673,8,Bounds for t + 5 when 6 < t < 9,unflagged,28,24,1,3,85.71,IRN / ISR / ROM
+M032673,8,Bounds for t + 5 when 6 < t < 9,unflagged with separated ranks,10,10,0,0,100.0,
+M032738,8,Meaning of xy + 1,all,32,19,7,6,59.38,BHR / MAR / ROM / SAU / TUN / TWN
+M032738,8,Meaning of xy + 1,unflagged,28,16,6,6,57.14,BHR / MAR / ROM / SAU / TUN / TWN
+M032738,8,Meaning of xy + 1,unflagged with separated ranks,5,5,0,0,100.0,
+M032116,8,Square perimeter given area of 144 cm²,all,33,27,1,5,81.82,ARM / BHR / KOR / RUS / TWN
+M032116,8,Square perimeter given area of 144 cm²,unflagged,29,24,1,4,82.76,BHR / KOR / RUS / TWN
+M032116,8,Square perimeter given area of 144 cm²,unflagged with separated ranks,13,13,0,0,100.0,

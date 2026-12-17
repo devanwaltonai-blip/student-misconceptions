@@ -1,0 +1,43 @@
+﻿collection,file,rows,unit
+Catalogue,evidence.csv,1384,"One historical observation, response category or contextual record. Start here."
+Catalogue,sources.csv,69,One source key with the consulted work and link. Joins to evidence by source_id.
+Catalogue,year_coverage.csv,246,"One year including gaps, with fieldwork separated from publication labels."
+Catalogue,comparisons.csv,35,One coded repeated response series with start and end values. Some overlap with other panels.
+History,interview_groups.csv,90,One interview stage or category with the denominator used in the source.
+History,explanations.csv,75,One reported explanation or summary with a locator and a catalogue ID.
+History,question_pairs.csv,15,One comparison of prompts and explanations. Check the wording and age differences.
+History,arithmetic_cells.csv,1566,"One historical error category by operation, grade and report. The counting unit varies."
+History,arithmetic_pairs.csv,48,One proposed crosswalk between 1926 and 1937 arithmetic categories.
+History,us_assessments.csv,316,"One US assessment response with age or grade, field year and publication cycle."
+History,annual_search.csv,37,One age band and survey period for UK search and advertising questions.
+Plants,plant_tree_history.csv,155,"One tree-related study group, related example or observation. Includes nonnumeric cases."
+Plants,plant_sources.csv,60,"One plant study with field period, task and source. in_series marks a baseline study."
+Plants,plant_groups.csv,208,One study group and phase. Group identifiers link multiple items asked of the same sample.
+Plants,plant_items.csv,616,One plant or comparison example per group. Retains the source scale and harmonized miss rate.
+Plants,plant_reports.csv,138,One publication per inclusion profile. Aggregates eligible groups within each study.
+Plants,plant_decades.csv,36,One decade and profile. Descriptive averages give included studies equal weight.
+Plants,plant_reason_counts.csv,194,One coded reason and its source-specific denominator. Reasons can overlap.
+Plants,plant_waves.csv,34,One plant at one interview wave or measurement occasion in a repeated sample.
+Plants,plant_transitions.csv,57,One transition or transition summary in a repeated interview study.
+Plants,plant_life_death.csv,20,"One age band by life classification in the 2009 Brazilian interviews, with separate death judgments."
+Garden tree,plant_garden_match.csv,8,One grade band and area comparison. Each All row includes its three area rows.
+Garden tree,plant_garden_cells.csv,54,"One 1977 site, sex and grade or age cell. Includes source percentages and reconstructed counts."
+Garden tree,plant_garden_items.csv,9,One item by grade band in 2000. Denominators vary by target.
+Garden tree,plant_garden_probes.csv,9,One 1977 grade or age group with separate prompted properties and repeat judgments.
+Garden tree,plant_garden_bounds.csv,27,One 1977 age or grade group and property with feasible overlap bounds.
+Garden tree,plant_garden_okada_1988.csv,7,One 1988 age group. Only sample composition is verified. No separate tree outcome.
+Garden tree,plant_garden_saga.csv,8,One panel and phase of a separate Saga experiment. Modelled scores are conditional on coding.
+Japan,plant_japan_reasons.csv,41,"One Japanese explanation, prompted property or documented gap. A record may have several themes."
+Japan,plant_japan_preschool.csv,28,One preschool target by group. Distinguishes age five from mixed ages and classes.
+Japan,plant_japan_tokyo.csv,10,One chart point per grade or age in the 1981 Tokyo materials. Ambiguous traces keep bounds.
+Japan,plant_japan_sakai.csv,26,"One possible response by class and plant item, Sakai in 1989."
+Japan,plant_japan_age10.csv,5,One assessment cycle for Japanese fourth graders aged ten. A separate set of columns per task.
+Japan,plant_japan_plants_2003.csv,2,One 2003 plant classification sample. The age-ten group is a subset of grade four.
+Japan,plant_japan_lion_terms.csv,63,One published scoring result or term count per TIMSS wave and rule. Grade four only.
+Japan,plant_japan_lion_scores.csv,6,One public-file sample and wave for the two-feature task. Distinct from the paper sample.
+Japan,plant_japan_bird_scores.csv,6,One public-file sample and wave for distinguishing living and nonliving things.
+Assessments,timss_items.csv,28,"One assessment item with paraphrased options, key and source."
+Assessments,timss_responses.csv,9584,"One option by system, item and cycle. Derived aggregate estimates and uncertainty."
+Assessments,timss_leaders.csv,793,One system and item with the leading incorrect option at all three waves.
+Assessments,timss_summary.csv,84,One item and analysis subset. Each subset uses overlapping systems.
+Assessments,timss_files.csv,165,"One released achievement file with edition, checksum and original archive."

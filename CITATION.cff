@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this release and the original sources for the observations you use."
+type: dataset
+title: "Student Misconceptions: Children's Ideas Over Time, 1781–2025"
+authors:
+  - family-names: Walton
+    given-names: Devan
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/devanwaltonai-blip/student-misconceptions"
+url: "https://devanwaltonai-blip.github.io/student-misconceptions/"
+keywords:
+  - student misconceptions
+  - science education
+  - historical data
+  - children's explanations
+  - repeated cross-sections
+  - TIMSS
+abstract: "A historical catalogue of reported ideas and answers, with separate tables covering plant and tree judgments, Japanese preschool and primary studies, interviews, arithmetic, media literacy and repeated international assessments."

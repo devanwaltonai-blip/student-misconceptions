@@ -1,0 +1,37 @@
+﻿profile,decade,reports,paired_reports,plant_miss_pct,paired_plant_pct,comparison_miss_pct,gap_pp,report_min,report_max,positive_gaps,study_ids,report_years,paired_study_ids,paired_report_years,paired_comparisons,approximate_reports,scoring_rules
+all,1940,2,1,48.45,55.4,0,55.4,41.5,55.4,1,granich / huang,1940 / 1945,huang,1945,nonhuman,0,items / includes unsure
+all,1950,2,2,17.5,17.5,3,14.5,12,23,2,klingensmith / klingberg,1953 / 1957,klingensmith / klingberg,1953 / 1957,nonhuman / nonhuman,0,items
+all,1960,4,4,32.3,32.3,4.06,28.24,8.0,52.5,4,king / nara / stern / miyamoto,1961 / 1962 / 1966 / 1967,king / nara / stern / miyamoto,1961 / 1962 / 1966 / 1967,nonhuman / nonhuman / nonhuman / nonhuman,2,includes unsure / rounded means / group judgment
+all,1970,5,4,29.83,28.54,2.04,26.5,17.6,37.43,4,katada / smeets / delval / mori / garden77,1974 / 1974 / 1975 / 1977 / 1979,katada / smeets / delval / garden77,1974 / 1974 / 1975 / 1979,nonhuman / nonhuman / nonhuman / human only,2,graph reading / items / summary / human comparator
+all,1980,6,4,27.72,35.77,2.94,32.83,9.4,54.17,4,tamir / ghani / carey / wax / khalil / chiba89,1981 / 1984 / 1985 / 1987 / 1987 / 1989,tamir / ghani / wax / khalil,1981 / 1984 / 1987 / 1987,nonhuman / nonhuman / includes human / nonhuman,3,secondary estimate / conflicting table / rounded means / graph reading / includes unsure
+all,1990,10,8,26.74,25.73,4.52,21.21,7.62,47.15,8,saito / stavy / nagano / tatano / hatano / hiroe93 / hashimoto / dai / chen / kusaka,1991 / 1992 / 1992 / 1992 / 1993 / 1993 / 1994 / 1995 / 1997 / 1997,saito / stavy / nagano / tatano / hatano / hashimoto / dai / chen,1991 / 1992 / 1992 / 1992 / 1993 / 1994 / 1995 / 1997,nonhuman / nonhuman / nonhuman / nonhuman / nonhuman / nonhuman / nonhuman / includes human,2,items / includes unsure / text and graph / list selection / graph reading / mixed categories
+all,2000,10,6,37.9,46.62,6.95,39.66,7.48,71.68,6,garden00 / yesilyurt / tachinami / anggoro / kobayashi / osaka / garrido / leddon / toyama / oliveira,2001 / 2004 / 2004 / 2005 / 2006 / 2006 / 2007 / 2008 / 2009 / 2009,yesilyurt / anggoro / kobayashi / osaka / leddon / oliveira,2004 / 2005 / 2006 / 2006 / 2008 / 2009,nonhuman / nonhuman / human only / nonhuman / includes human / nonhuman,2,includes unsure / living or dead / graph reading / human comparator / items / group judgment / conflicting table
+all,2010,11,6,43.59,36.55,8.91,27.64,11.07,88.89,6,strandell / vestena / villa / lorenzi / galicia / tarifa / ebina / mex / villa2 / ozgur / panel,2010 / 2010 / 2013 / 2013 / 2014 / 2014 / 2015 / 2016 / 2017 / 2018 / 2018,villa / lorenzi / galicia / mex / villa2 / ozgur,2013 / 2013 / 2014 / 2016 / 2017 / 2018,nonhuman / nonhuman / includes human / nonhuman / nonhuman / nonhuman,1,unqualified yes / coded interviews / both pictures / graph reading / group judgment / includes unsure / explicit denial
+all,2020,5,5,34.57,34.57,4.54,30.03,11.54,63.33,5,ozturk / onat / zach / greece / hakansson,2021 / 2024 / 2024 / 2025 / 2025,ozturk / onat / zach / greece / hakansson,2021 / 2024 / 2024 / 2025 / 2025,nonhuman / nonhuman / nonhuman / human only / nonhuman,0,includes unsure / items / human comparator
+items,1940,1,0,41.5,,,,41.5,41.5,0,granich,1940,,,,0,items
+items,1950,2,2,17.5,17.5,3,14.5,12,23,2,klingensmith / klingberg,1953 / 1957,klingensmith / klingberg,1953 / 1957,nonhuman / nonhuman,0,items
+items,1960,0,0,,,,,,,0,,,,,,0,
+items,1970,2,2,36.22,36.22,3.2,33.02,35,37.43,2,smeets / delval,1974 / 1975,smeets / delval,1974 / 1975,nonhuman / nonhuman,0,items
+items,1980,0,0,,,,,,,0,,,,,,0,
+items,1990,4,4,30.87,30.87,1.9,28.97,19.5,47.15,4,saito / stavy / hatano / dai,1991 / 1992 / 1993 / 1995,saito / stavy / hatano / dai,1991 / 1992 / 1993 / 1995,nonhuman / nonhuman / nonhuman / nonhuman,0,items
+items,2000,1,1,71.68,71.68,10.37,61.3,71.68,71.68,1,osaka,2006,osaka,2006,nonhuman,0,items
+items,2010,0,0,,,,,,,0,,,,,,0,
+items,2020,1,1,35.0,35.0,5.0,30.0,35.0,35.0,1,onat,2024,onat,2024,nonhuman,0,items
+early,1940,1,0,41.5,,,,41.5,41.5,0,granich,1940,,,,0,items
+early,1950,1,1,12,12,6,6,12,12,1,klingberg,1957,klingberg,1957,nonhuman,0,items
+early,1960,3,3,28.05,28.05,4.77,23.28,5.0,52.5,3,king / nara / miyamoto,1961 / 1962 / 1967,king / nara / miyamoto,1961 / 1962 / 1967,nonhuman / nonhuman / nonhuman,1,includes unsure / group judgment
+early,1970,4,3,38.7,39.94,4.37,35.57,26,60,3,katada / smeets / mori / garden77,1974 / 1974 / 1977 / 1979,katada / smeets / garden77,1974 / 1974 / 1979,nonhuman / nonhuman / human only,2,graph reading / items / summary / human comparator
+early,1980,3,2,33.43,48.44,3.13,45.3,3.4,61.5,2,wax / khalil / chiba89,1987 / 1987 / 1989,wax / khalil,1987 / 1987,includes human / nonhuman,1,graph reading / includes unsure
+early,1990,10,8,30.41,29.09,3.87,25.22,9,49,8,saito / stavy / nagano / tatano / hatano / hiroe93 / hashimoto / dai / chen / kusaka,1991 / 1992 / 1992 / 1992 / 1993 / 1993 / 1994 / 1995 / 1997 / 1997,saito / stavy / nagano / tatano / hatano / hashimoto / dai / chen,1991 / 1992 / 1992 / 1992 / 1993 / 1994 / 1995 / 1997,nonhuman / nonhuman / nonhuman / nonhuman / nonhuman / nonhuman / nonhuman / includes human,2,items / includes unsure / text and graph / list selection / graph reading / mixed categories
+early,2000,8,5,38.12,49.89,5.5,44.39,4.35,81.82,5,yesilyurt / tachinami / anggoro / kobayashi / osaka / garrido / leddon / toyama,2004 / 2004 / 2005 / 2006 / 2006 / 2007 / 2008 / 2009,yesilyurt / anggoro / kobayashi / osaka / leddon,2004 / 2005 / 2006 / 2006 / 2008,nonhuman / nonhuman / human only / nonhuman / includes human,2,includes unsure / living or dead / graph reading / human comparator / items / group judgment
+early,2010,9,5,51.42,41.79,6.5,35.29,32.67,88.89,5,strandell / villa / lorenzi / galicia / tarifa / ebina / mex / villa2 / panel,2010 / 2013 / 2013 / 2014 / 2014 / 2015 / 2016 / 2017 / 2018,villa / lorenzi / galicia / mex / villa2,2013 / 2013 / 2014 / 2016 / 2017,nonhuman / nonhuman / includes human / nonhuman / nonhuman,1,unqualified yes / both pictures / graph reading / group judgment / includes unsure
+early,2020,2,2,55.35,55.35,5.0,50.35,47.37,63.33,2,ozturk / greece,2021 / 2025,ozturk / greece,2021 / 2025,nonhuman / human only,0,includes unsure / human comparator
+tree,1940,2,0,52.7,,,,50,55.4,0,granich / huang,1940 / 1945,,,,0,items / includes unsure
+tree,1950,1,0,12,,,,12,12,0,klingberg,1957,,,,0,items
+tree,1960,3,0,46.77,,,,30.42,63,0,king / nara / stern,1961 / 1962 / 1966,,,,2,includes unsure / reconstructed / rounded means
+tree,1970,3,0,37.27,,,,24.11,45,0,smeets / delval / garden77,1974 / 1975 / 1979,,,,0,items / human comparator
+tree,1980,1,0,52.78,,,,52.78,52.78,0,ghani,1984,,,,0,conflicting table
+tree,1990,7,0,22.29,,,,7,39.95,0,stavy / nagano / tatano / hiroe93 / hashimoto / dai / kusaka,1992 / 1992 / 1992 / 1993 / 1994 / 1995 / 1997,,,,2,items / includes unsure / text and graph / list selection / graph reading
+tree,2000,7,0,40.32,,,,7.48,75.53,0,garden00 / yesilyurt / tachinami / kobayashi / osaka / toyama / oliveira,2001 / 2004 / 2004 / 2006 / 2006 / 2009 / 2009,,,,0,includes unsure / living or dead / human comparator / items / conflicting table
+tree,2010,3,0,37.87,,,,11.14,88.89,0,strandell / vestena / ozgur,2010 / 2010 / 2018,,,,0,unqualified yes / coded interviews / explicit denial
+tree,2020,4,0,32.08,,,,7.69,70.0,0,ozturk / onat / zach / hakansson,2021 / 2024 / 2024 / 2025,,,,0,includes unsure / items
