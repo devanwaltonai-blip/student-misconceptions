@@ -1,140 +1,373 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Is a tree alive? · Student Misconceptions</title>
-<meta name="description" content="Explore children's explanations across more than two centuries. Compare repeated questions, trace original sources and download the historical dataset.">
-<meta name="theme-color" content="#faf5e7">
-<link rel="canonical" href="https://devanwaltonai-blip.github.io/student-misconceptions/">
-<meta property="og:title" content="Is a tree alive? Student Misconceptions, 1781–2025">
-<meta property="og:description" content="How did children's answers change when researchers asked the same question years apart? A historical dataset and interactive guide.">
-<meta property="og:image" content="https://devanwaltonai-blip.github.io/student-misconceptions/assets/tree.webp">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/mark.svg">
-<link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<script defer src="assets/data.js"></script>
-<script defer src="assets/site.js"></script>
-</head>
-<body>
-<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
-<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v16m-7-7 7 7 7-7"/></symbol>
-<symbol id="get" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
-<symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
-<symbol id="branch" viewBox="0 0 82 30"><path d="M2 17Q50 23 79 6M27 18L15 4M40 18 30 3M52 16 46 2M64 13 59 4M28 18 16 27M45 17 38 29M58 15 52 26M69 11 67 21"/></symbol>
-</svg>
-<a class="skip" href="#findings">Skip to the findings</a>
-<div class="paper" id="top">
-<header class="wrap">
-<a class="wordmark" href="#top"><img src="assets/mark.svg" width="40" height="40" alt="">Student Misconceptions</a>
-<nav aria-label="Main"><a href="#findings">Findings</a><a href="#records">Browse records</a><a href="#methods">Methods</a>
-<a class="nav-get" href="#data"><svg><use href="#get"/></svg>Get the data</a></nav>
-</header>
-</div>
-<main>
-<div class="paper">
-<section class="hero wrap" aria-labelledby="title">
-<div class="intro">
-<div class="eyebrow"><i></i> A historical dataset &nbsp; 1781–2025</div>
-<h1 id="title">Is a tree<br><em>alive?<svg aria-hidden="true" viewBox="0 0 360 30" preserveAspectRatio="none"><path fill="currentColor" d="M2 22C75 0 254-3 355 15L350 18C249 10 101 11 3 26ZM10 27C142 8 282 10 358 20Q193 11 10 29Z"/></svg></em></h1>
-<p>In 1977, researchers asked children in Japan if a garden tree was alive. They asked again 23 years later. How did the answers change?</p>
-<div class="actions"><a class="button" href="#findings">See the findings <svg><use href="#down"/></svg></a><a class="button light" href="#records"><svg><use href="#find"/></svg>Browse records</a></div>
-</div>
-<img class="tree" src="assets/tree.webp" alt="A child looks up at a red bird in a leafy tree as two leaves drift down." width="1206" height="1305" fetchpriority="high">
-</section>
-</div>
-<noscript><div class="wrap section">Turn on JavaScript to interact with the figures and filter the catalogue. The <a href="#data">CSV downloads</a> and <a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/METHODS.md">methods</a> also work without JavaScript.</div></noscript>
-<section id="findings" class="dark section" aria-labelledby="change">
-<div class="wrap split">
-<div><div class="eyebrow"><i></i> Japan &nbsp; / &nbsp; 1977 and 2000</div>
-<h2 id="change">More young pupils said <em>yes</em> in 2000.</h2>
-<p>Across all three areas combined, the share of pupils in grades 1–3 who called the tree alive rose from 83% to 91%. In grades 4–6, it stayed near 94%.</p>
-<p class="secondary">These were different groups of children. The later survey covered broader areas and added an “unsure” option. Try changing how those answers count.</p>
-<a class="source" href="data/plant_garden_match.csv" download>Download the comparison <svg><use href="#get"/></svg></a>
-</div>
-<figure class="chart" id="garden">
-<figcaption>Who said the tree was alive?</figcaption>
-<div class="filters"><label>Compare areas<select id="area"><option value="All">All three areas</option><option value="Sapporo">Sapporo / Hokkaido</option><option value="Tokyo">Tokyo / Kanto</option><option value="Saga">Saga / Kyushu</option></select></label>
-<label>“Unsure” in 2000<select id="uncertain"><option value="all">Keep in total</option><option value="decided">Exclude from total</option><option value="upper">Count as yes</option></select></label></div>
-<div id="bars" aria-live="polite"></div>
-<div class="sources"><a href="https://luke.repo.nii.ac.jp/record/351/files/20010302160814954708003.pdf#page=15">1977 results ↗</a><a href="https://asahikawa-med.repo.nii.ac.jp/record/3232/files/1762.pdf#page=80">2000 results ↗</a></div>
-</figure>
-</div>
-</section>
-<section class="wrap section reasons" aria-labelledby="why">
-<div class="eyebrow"><i></i> In the classroom &nbsp; / &nbsp; 1961–2024</div>
-<h2 id="why">What counts as <em>proof?</em></h2>
-<p class="measure">A tree stands still, but its leaves move. Children used both observations to decide whether a tree was alive. Select a year to see how they explained it.</p>
-<div class="years" id="dates" role="group" aria-label="Choose a classroom year"></div>
-<div id="voices" aria-live="polite"></div>
-<div class="small footline"><span>English paraphrases from separate studies. The examples cannot establish how often a reason occurred over time.</span><a href="data/plant_japan_reasons.csv" download>All 41 records ↓</a></div>
-</section>
-<section class="tint section" aria-labelledby="lion-title">
-<div class="wrap split">
-<div><div class="eyebrow"><i></i> Same task &nbsp; / &nbsp; Japanese fourth graders</div>
-<h2 id="lion-title">What do a tree and a lion have in <em>common?</em></h2>
-<p>Pupils were told that both are alive and need water. They had to name two more similarities.</p>
-<p class="secondary">From 2007 to 2015, fewer responses described how the two looked. Growth remained the most common idea that earned credit.</p>
-<a class="source" href="https://www.jstage.jst.go.jp/article/jssep/45/0/45_567/_pdf/-char/ja#page=3">See the published tables ↗</a></div>
-<figure class="chart" id="lion">
-<figcaption>What pupils mentioned</figcaption>
-<div class="sub">Mentions per 100 cases in the published analysis</div>
-<div class="switch" role="group" aria-label="How to score the explanations"><button type="button" data-rule="strict" aria-pressed="true">Strict scoring</button><button type="button" data-rule="lenient" aria-pressed="false">Lenient scoring</button></div>
-<div id="terms" aria-live="polite"></div>
-<div class="sources"><a href="data/plant_japan_lion_terms.csv" download>Download terms ↓</a><a href="#methods">About the samples</a></div>
-</figure></div>
-</section>
-<section class="wrap section split math" aria-labelledby="math-title">
-<div><div class="eyebrow"><i></i> Beyond trees &nbsp; / &nbsp; US fourth graders</div>
-<h2 id="math-title">The same mistake, <em>less often.</em></h2>
-<p>What number goes in the box? Choose one to see how many pupils picked it in three assessments.</p>
-<p class="secondary">The most common wrong answer was 11 each time. Adding the numbers on the left gives 11, but both sides of the equation need to match. A choice alone cannot tell us a child’s reasoning.</p>
-<a class="source" href="https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Math.pdf#page=25">View the original item ↗</a></div>
-<figure class="chart quiz">
-<figcaption aria-label="Three plus eight equals blank plus six">3 + 8 = <span id="blank" aria-hidden="true"></span> + 6</figcaption>
-<div id="answers" class="switch" role="group" aria-label="Pick a number for the blank"></div>
-<div id="math-bars" aria-live="polite"></div>
-<div class="small">Weighted share of valid responses in the Trends in International Mathematics and Science Study (TIMSS). Your selection stays in this browser.</div>
-</figure>
-</section>
-<section id="records" class="section" aria-labelledby="records-title"><div class="wrap">
-<div class="eyebrow"><i></i> The collection &nbsp; / &nbsp; 1781–2025</div>
-<h2 id="records-title">Browse the <em>records.</em></h2>
-<p class="measure">Start with the historical catalogue or switch to a focused collection. Open a record for its source, sample and limits. Some studies appear in more than one collection.</p>
-<div class="tabs" role="group" aria-label="Collection"><button data-group="catalogue" aria-pressed="true">Historical catalogue <span>1,384</span></button><button data-group="trees" aria-pressed="false">Tree studies <span>155</span></button><button data-group="items" aria-pressed="false">Repeated test items <span>793</span></button></div>
-<div class="browse">
-<form id="query" role="search">
-<label class="query">Search records<span class="search"><svg><use href="#find"/></svg><input id="q" type="search" placeholder="Try moon, fractions or dreams" autocomplete="off"></span></label>
-<label><span id="filter-title">Topic</span><select id="filter"></select></label>
-<label><span id="period-title">Period</span><select id="period"></select></label>
-<button type="reset" class="link">Reset</button>
-</form>
-<div class="small" id="guide"></div>
-<div class="result-line"><span id="total" role="status"></span><button class="link" id="export">Download results <svg><use href="#get"/></svg></button></div>
-<div id="matches"></div>
-<div class="pages"><button id="prev" class="link"><svg class="flip"><use href="#arrow"/></svg> Previous</button><span id="page"></span><button id="next" class="link">Next <svg><use href="#arrow"/></svg></button></div>
-</div></div></section>
-<section id="methods" class="section wrap split" aria-labelledby="methods-title">
-<div><div class="eyebrow"><i></i> Using the evidence</div><h2 id="methods-title">What can we <em>compare?</em></h2>
-<p>The collection began with <a href="https://www.gutenberg.org/ebooks/28709">Practical Education</a> and <a href="https://www.gutenberg.org/ebooks/62175">Studies of Childhood</a>. It grew to include interviews, classroom studies and repeated assessments.</p>
-<a class="source" href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/METHODS.md">Read the methods ↗</a></div>
-<div class="faq">
-<details open><summary>Does every year have data?</summary><p>No. The catalogue has records under 78 distinct year labels. Some mark publication, others fieldwork or an inferred date. The earliest year, 1781, is inferred from a diary. We leave missing years empty.</p></details>
-<details><summary>What happened in 1988?</summary><p>Okada interviewed 69 children. The available summary combines two surveys, so we cannot isolate a 1988 tree percentage. A separate 1988 paper on 40 preschoolers in Saga shows scores with uncertain handling of partial credit. Neither supplies a comparable third rate.</p><a href="data/plant_garden_saga.csv" download>Saga chart readings ↓</a></details>
-<details><summary>Why do the sample sizes differ?</summary><p>The Japanese paper on trees and lions lists 669, 628 and 643 fourth graders. The public TIMSS files have 641, 624 and 621 assigned cases. Full-credit counts agree. The reason for the difference is unknown, so the chart uses the paper’s denominators throughout.</p></details>
-<details><summary>Is every record a misconception?</summary><p>No. Children’s questions, correct answers, uncertainty and comparison categories provide context. Sources differ in language, age, sampling and scoring. Check each record before interpreting it as a belief.</p></details>
-</div></section>
-<section id="data" class="section dark" aria-labelledby="data-title"><div class="wrap split">
-<div><div class="eyebrow"><i></i> Public release &nbsp; / &nbsp; v1.0.0</div>
-<h2 id="data-title">Get the <em>data.</em></h2><p>Download all 42 CSV tables with the codebook, methods, source notes and checksums.</p>
-<a class="button" href="downloads/student-misconceptions-v1.0.0.zip" download>Download ZIP <svg><use href="#get"/></svg></a>
-</div>
-<div class="files"><a download href="data/evidence.csv">Historical catalogue <small>1,384 rows · CSV ↓</small></a><a href="data/plant_tree_history.csv" download>Tree studies <small>155 rows · CSV ↓</small></a><a href="data/plant_japan_age10.csv" download>Age ten in Japan <small>5 cycles · CSV ↓</small></a><a href="data/timss_leaders.csv" download>Leading wrong answers <small>793 rows · CSV ↓</small></a>
-<a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/CODEBOOK.md">Codebook and file guide <small>All 42 tables ↗</small></a></div>
-</div></section>
-</main>
-<footer class="wrap"><div>Student Misconceptions &nbsp; / &nbsp; Devan Walton</div><div><a href="https://github.com/devanwaltonai-blip/student-misconceptions">GitHub ↗</a><a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/CITATION.cff">Cite the dataset</a><a href="#top">Back to top ↑</a></div></footer>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Is a tree alive? · Student Misconceptions</title>
+    <meta
+      name="description"
+      content="Explore children's explanations across more than two centuries. Compare repeated questions, trace original sources and download the historical dataset."
+    />
+    <meta name="theme-color" content="#d7f4a3" />
+    <link rel="canonical" href="https://devanwaltonai-blip.github.io/student-misconceptions/" />
+    <meta property="og:title" content="Is a tree alive? Student Misconceptions, 1781–2025" />
+    <meta
+      property="og:description"
+      content="How did children's answers change when researchers asked the same question years apart? A historical dataset and interactive guide."
+    />
+    <meta
+      property="og:image"
+      content="https://devanwaltonai-blip.github.io/student-misconceptions/assets/tree.webp"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link
+      rel="preload"
+      href="assets/fonts/fraunces-latin-full-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/dm-sans-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/site.css?v=2" />
+    <script defer src="assets/data.js"></script>
+    <script defer src="assets/site.js?v=2"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v16m-7-7 7 7 7-7" /></symbol>
+      <symbol id="get" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5" /></symbol>
+      <symbol id="find" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15 15 6 6" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></symbol>
+      <symbol id="twig" viewBox="0 0 104 75">
+        <g stroke="currentColor" stroke-width="3.4">
+          <path d="M9 70Q39 38 94 17M33 48Q45 36 45 13M63 31Q73 22 76 8M45 41Q61 42 79 51M23 56L23 34" />
+        </g>
+      </symbol>
+      <symbol id="sprig" viewBox="0 0 104 75">
+        <use href="#twig" />
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M23 45Q4 39 10 14Q30 23 23 45M44 25Q28 19 35 1Q52 6 44 25M59 36Q44 21 62 9Q68 26 59 36M67 25Q64 3 87 2Q83 18 67 25M78 23Q88 6 103 15Q100 32 78 23M51 42Q76 30 93 48Q74 57 51 42M31 50Q52 43 62 66Q44 70 31 50"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#findings">Skip to the findings</a>
+    <div class="paper" id="top">
+      <header class="wrap">
+        <a class="wordmark" href="#top"
+          ><img src="assets/mark.svg" width="42" height="42" alt="" /><span
+            >Student Misconceptions<span class="dates"><span>, </span>1781–2025</span></span
+          ></a
+        >
+        <nav aria-label="Main">
+          <a href="#findings">What we found</a>
+          <a href="#records">Browse records</a>
+          <a href="#methods">Data and methods</a>
+        </nav>
+      </header>
+    </div>
+    <main>
+      <div class="paper">
+        <section class="hero wrap" aria-labelledby="title">
+          <div class="intro">
+            <h1 id="title">
+              Is a tree<br /><span
+                >alive?<svg aria-hidden="true" viewBox="0 0 360 30" preserveAspectRatio="none">
+                  <path
+                    fill="currentColor"
+                    d="M2 22C75 0 254-3 355 15L350 18C249 10 101 11 3 26ZM10 27C142 8 282 10 358 20Q193 11 10 29Z"
+                  /></svg
+              ></span>
+            </h1>
+            <p>
+              Researchers in Japan asked children this question in 1977 and again in 2000. In grades 1–3, the
+              share who said yes rose from <strong>83% to 91%.</strong>
+            </p>
+            <div class="actions">
+              <a class="button" href="#findings"
+                >See the findings <svg><use href="#down" /></svg></a
+              ><a class="button light" href="#data"
+                >Get the data <svg><use href="#get" /></svg
+              ></a>
+            </div>
+          </div>
+          <img
+            class="tree"
+            src="assets/tree.webp"
+            alt="A child looks up at a red bird in a leafy tree as two leaves drift down."
+            width="1206"
+            height="1305"
+            fetchpriority="high"
+          />
+        </section>
+      </div>
+      <noscript
+        ><div class="wrap section">
+          Turn on JavaScript to interact with the figures and filter the catalogue. The
+          <a href="#data">CSV downloads</a> and
+          <a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/METHODS.md"
+            >methods</a
+          >
+          also work without JavaScript.
+        </div></noscript
+      >
+      <section id="findings" class="dark section" aria-labelledby="change">
+        <div class="wrap">
+          <h2 id="change">The biggest change was in the early grades.</h2>
+          <p>
+            Across the three areas combined, about 94% of pupils in grades 4–6 said yes in both years.
+            Researchers surveyed different children and covered a wider area in 2000.
+          </p>
+          <figure id="garden">
+            <div class="chart-head">
+              <figcaption>Who said the tree was alive?</figcaption>
+              <div class="filters">
+                <label
+                  >Compare areas<select id="area">
+                    <option value="All">All three areas</option>
+                    <option value="Sapporo">Sapporo / Hokkaido</option>
+                    <option value="Tokyo">Tokyo / Kanto</option>
+                    <option value="Saga">Saga / Kyushu</option>
+                  </select></label
+                >
+                <label
+                  >“Unsure” in 2000<select id="uncertain">
+                    <option value="all">Keep in total</option>
+                    <option value="decided">Exclude from total</option>
+                    <option value="upper">Count as yes</option>
+                  </select></label
+                >
+              </div>
+            </div>
+            <div id="bars" aria-live="polite"></div>
+            <div class="sources">
+              <a href="data/plant_garden_match.csv" download
+                >Download comparison <svg><use href="#get" /></svg></a
+              ><a href="https://luke.repo.nii.ac.jp/record/351/files/20010302160814954708003.pdf#page=15"
+                >1977 results ↗</a
+              ><a href="https://asahikawa-med.repo.nii.ac.jp/record/3232/files/1762.pdf#page=80"
+                >2000 results ↗</a
+              >
+            </div>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap section reasons" aria-labelledby="why">
+        <h2 id="why">What made a tree seem alive?</h2>
+        <p>
+          For some children, a tree standing still meant it couldn’t be alive. Others pointed to growth or
+          falling leaves. Pick a year to see how children in Japan explained their answers.
+        </p>
+        <div class="years" id="dates" role="group" aria-label="Choose a study year"></div>
+        <div id="voices" aria-live="polite"></div>
+        <div class="small footline">
+          <span
+            >These English paraphrases from separate studies show which ideas recurred. The studies can’t tell
+            us how common each idea was over time.</span
+          ><a href="data/plant_japan_reasons.csv" download
+            >All 41 records <svg><use href="#get" /></svg
+          ></a>
+        </div>
+      </section>
+      <section class="tint section" aria-labelledby="lion-title">
+        <div class="wrap">
+          <h2 id="lion-title">What do a tree and a lion have in common?</h2>
+          <p>
+            Japanese fourth graders were told that both are alive and need water. They had to name two more
+            similarities. Fewer mentioned appearance in 2015 than in 2007. Growth was the most common idea to
+            earn credit in all three surveys.
+          </p>
+          <figure id="lion">
+            <div class="chart-head">
+              <figcaption>What pupils mentioned <small>Mentions per 100 pupils in the study</small></figcaption>
+              <div class="switch" role="group" aria-label="How to score the explanations">
+                <button type="button" data-rule="strict" aria-pressed="true">Strict scoring</button
+                ><button type="button" data-rule="lenient" aria-pressed="false">Lenient scoring</button>
+              </div>
+            </div>
+            <div id="terms" aria-live="polite"></div>
+            <div class="sources">
+              <a href="data/plant_japan_lion_terms.csv" download
+                >Download terms <svg><use href="#get" /></svg></a
+              ><a href="https://www.jstage.jst.go.jp/article/jssep/45/0/45_567/_pdf/-char/ja#page=3"
+                >Published tables ↗</a
+              ><a href="#methods">About the samples</a>
+            </div>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap section math" aria-labelledby="math-title">
+        <h2 id="math-title">The same mistake, less often.</h2>
+        <p>
+          In three US math tests, the most common wrong answer among fourth graders was 11. It’s the sum on the
+          left, but the two sides have to balance.
+        </p>
+        <div class="quiz">
+          <div class="problem">
+            <div class="equation" role="math" aria-label="Three plus eight equals blank plus six">
+              3 + 8 = <span id="blank" aria-hidden="true"></span> + 6
+            </div>
+            <p>Pick a number to see how many chose it.</p>
+            <div id="answers" class="switch" role="group" aria-label="Pick a number for the blank"></div>
+          </div>
+          <div id="math-bars" aria-live="polite"></div>
+        </div>
+        <div class="footline">
+          <div class="small">
+            Bars show the weighted share of valid answers on the TIMSS assessment. A choice alone cannot tell us
+            a child’s reasoning.
+          </div>
+          <a href="https://nces.ed.gov/timss/pdf/TIMSS2011_G4_Math.pdf#page=25">Original question ↗</a>
+        </div>
+      </section>
+      <section id="records" class="section" aria-labelledby="records-title">
+        <div class="wrap">
+          <h2 id="records-title">Browse the records.</h2>
+          <p>
+            Explore children’s ideas across 16 subjects, from arithmetic to astronomy. The three collections
+            overlap. Open any record to see its source.
+          </p>
+          <div class="tabs" role="group" aria-label="Collection">
+            <button data-group="catalogue" aria-pressed="true">Historical catalogue <span>1,384</span></button
+            ><button data-group="trees" aria-pressed="false">Tree studies <span>155</span></button
+            ><button data-group="items" aria-pressed="false">Repeated test items <span>793</span></button>
+          </div>
+          <div class="browse">
+            <form id="query" role="search">
+              <label class="query"
+                >Search records<span class="search"
+                  ><svg><use href="#find" /></svg
+                  ><input
+                    id="q"
+                    type="search"
+                    placeholder="Try moon, fractions or dreams"
+                    autocomplete="off" /></span
+              ></label>
+              <label
+                ><span id="filter-title">Topic</span
+                ><select id="filter"></select
+              ></label>
+              <label
+                ><span id="period-title">Period</span
+                ><select id="period"></select
+              ></label>
+              <button type="reset" class="link">Reset</button>
+            </form>
+            <div class="small" id="guide"></div>
+            <div class="result-line">
+              <span id="total" role="status"></span
+              ><button class="link" id="export">
+                Download results <svg><use href="#get" /></svg>
+              </button>
+            </div>
+            <div id="matches"></div>
+            <div class="pages">
+              <button id="prev" class="link">
+                <svg class="flip"><use href="#arrow" /></svg> Previous</button
+              ><span id="page"></span
+              ><button id="next" class="link">
+                Next <svg><use href="#arrow" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="methods" class="section wrap split" aria-labelledby="methods-title">
+        <div>
+          <h2 id="methods-title">What can we compare?</h2>
+          <p>
+            The collection began with
+            <a href="https://www.gutenberg.org/ebooks/28709">Practical Education</a> and
+            <a href="https://www.gutenberg.org/ebooks/62175">Studies of Childhood</a>. It grew to include
+            interviews, classroom studies and repeated assessments.
+          </p>
+          <a
+            class="source"
+            href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/METHODS.md"
+            >Read the methods ↗</a
+          >
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Does every year have data?</summary>
+            <p>
+              No. The catalogue has records under 78 distinct year labels. Some mark publication, others
+              fieldwork or an inferred date. The earliest year, 1781, is inferred from a diary. We leave missing
+              years empty.
+            </p>
+          </details>
+          <details>
+            <summary>What happened in 1988?</summary>
+            <p>
+              Okada interviewed 69 children. The available summary combines two surveys, so we cannot isolate a
+              1988 tree percentage. A separate 1988 paper on 40 preschoolers in Saga shows scores with uncertain
+              handling of partial credit. Neither supplies a comparable third rate.
+            </p>
+            <a href="data/plant_garden_saga.csv" download>Saga chart readings ↓</a>
+          </details>
+          <details>
+            <summary>Why do the sample sizes differ?</summary>
+            <p>
+              The Japanese paper on trees and lions lists 669, 628 and 643 fourth graders. The public TIMSS
+              files have 641, 624 and 621 assigned cases. Full-credit counts agree. The reason for the
+              difference is unknown, so the chart uses the paper’s denominators throughout.
+            </p>
+          </details>
+          <details>
+            <summary>Is every record a misconception?</summary>
+            <p>
+              No. Children’s questions, correct answers, uncertainty and comparison categories provide context.
+              Sources differ in language, age, sampling and scoring. Check each record before interpreting it as
+              a belief.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="data" class="section dark" aria-labelledby="data-title">
+        <div class="wrap split">
+          <div>
+            <h2 id="data-title">Get the data.</h2>
+            <p>Download all 42 CSV tables with the codebook, methods, source notes and checksums.</p>
+            <a class="button" href="downloads/student-misconceptions-v1.0.0.zip" download
+              >Download ZIP <svg><use href="#get" /></svg></a
+            ><span class="version">v1.0.0 · 1.1 MB</span>
+          </div>
+          <div class="files">
+            <a download href="data/evidence.csv">Historical catalogue <small>1,384 rows · CSV ↓</small></a
+            ><a href="data/plant_tree_history.csv" download>Tree studies <small>155 rows · CSV ↓</small></a
+            ><a href="data/plant_japan_age10.csv" download>Age ten in Japan <small>5 cycles · CSV ↓</small></a
+            ><a href="data/timss_leaders.csv" download>Leading wrong answers <small>793 rows · CSV ↓</small></a>
+            <a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/CODEBOOK.md"
+              >Codebook and file guide <small>All 42 tables ↗</small></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="paper">
+      <div class="wrap">
+        <div class="author">
+          <img src="assets/mark.svg" width="36" height="36" alt="" />Student Misconceptions
+          <span>by Devan Walton</span>
+        </div>
+        <div>
+          <a href="https://github.com/devanwaltonai-blip/student-misconceptions">GitHub ↗</a
+          ><a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/CITATION.cff"
+            >Cite the dataset</a
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

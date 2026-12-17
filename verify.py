@@ -1,6 +1,7 @@
 """Verify release structure, displayed numerators, item ranks, checksums and local links."""
 import collections
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 import re
 from zipfile import ZipFile
 from scripts.build import ROOT, ZIP, read, table, site_data, release
@@ -114,7 +115,7 @@ class LocalLinks(HTMLParser):
         for key in ('href','src'):
             uri=a.get(key,'')
             if uri and not uri.startswith(('https://','#','http://')):
-                assert (ROOT/uri).is_file(),uri
+                assert (ROOT/urlsplit(uri).path).is_file(),uri
 
 def files():
     assert (ROOT/'assets/data.js').read_bytes()==site_data()

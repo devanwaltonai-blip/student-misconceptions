@@ -20,10 +20,14 @@ function garden(){
     const n=Number(r.n_2000)-(mode==='decided'?unsure:0);
     const b=100*y/n;
     const change=(b-a).toFixed(1);
-    const label=mode==='all'?'observed':mode==='upper'?'if all unsure said yes':'excluding unsure';
-    return '<div class="band"><strong>'+r.grade_band+' <span>'+(Number(change)>0?'+':'')+change+' points</span></strong>'+
-      bar(1977,a)+bar(2000,b,'later')+'<small>'+r.yes_1977+' of '+r.n_1977+' in 1977 · '+y+' of '+n+' in 2000 ('+label+')</small></div>';
-  }).join('')+'<div class="small">In 2000, '+rows[0].unsure_2000+' younger and '+rows[1].unsure_2000+' older pupils chose “unsure”. In 1977, pupils had only two choices.</div>';
+    const sign=Number(change)>0?'+':'';
+    return '<div class="band"><div class="group"><strong>'+r.grade_band+'</strong>'+
+      '<span>'+sign+change.replace('-','−')+' percentage points</span></div>'+
+      '<div class="bars">'+bar(1977,a)+bar(2000,b,'later')+
+      '<small>'+r.yes_1977+' of '+r.n_1977+' in 1977 · '+y+' of '+n+' in 2000</small></div></div>';
+  }).join('')+'<p class="note">Only the 2000 survey offered “unsure”. '+
+    rows[0].unsure_2000+' younger and '+rows[1].unsure_2000+' older pupils chose it. '+
+    ({all:'They count toward the total, but only “yes” answers count toward the share shown.',upper:'Here, all “unsure” answers count as “yes” to show the highest possible share.',decided:'The percentages and totals here exclude those pupils.'})[mode]+'</p>';
 }
 $('area').onchange=$('uncertain').onchange=garden;
 garden();
@@ -38,8 +42,8 @@ const years={
 function voices(y){
   const [label,a,b,c,d,id]=years[y];
   const r=data.reasons.find(r=>r.record_id===id);
-  const voice=(side,text,note)=>'<div class="voice"><span>'+side+'</span><b>'+text+'</b><p>'+note+'</p></div>';
-  $('voices').innerHTML='<div class="v-title"><span>'+y+' · '+label+'</span>'+source(r.url,'Read the source')+'</div><div class="pair">'+voice(y==='2003'?'Dead':'No',a,b)+voice(y==='2003'?'Alive':'Yes',c,d)+'</div>';
+  const voice=(side,text,note,art)=>'<div class="voice"><div class="side"><span>'+side+'</span><svg aria-hidden="true"><use href="#'+art+'"/></svg></div><b>'+text+'</b><p>'+note+'</p></div>';
+  $('voices').innerHTML='<div class="v-title"><span>'+y+' · '+label+'</span>'+source(r.url,'Read the source')+'</div><div class="pair">'+voice(y==='2003'?'Dead':'No',a,b,'twig')+voice(y==='2003'?'Alive':'Yes',c,d,'sprig')+'</div>';
   pressed($('dates'),'year',y);
 }
 for(const year of Object.keys(years)){
@@ -52,15 +56,15 @@ function terms(rule){
   const sel=data.terms.filter(r=>r.scoring===rule);
   const waves=['2007','2011','2015'];
   const labels=[['Growth','growth or development'],['Appearance','appearance'],['Location','location'],['Sun','sun']];
-  const line=(title,values)=>'<div class="term"><span>'+title+'</span>'+values.join('')+'</div>';
+  const line=(title,values)=>'<tr><th scope="row">'+title+'</th>'+values.join('')+'</tr>';
   const series=(kind,field)=>waves.map(y=>sel.find(r=>r.wave===y && (field?r.label_en===field:r.outcome===kind)));
-  $('terms').innerHTML=line('Idea',waves.map(y=>'<span>'+y+'</span>'))+
+  $('terms').innerHTML='<table aria-label="Mentions per 100 pupils in each survey"><thead><tr><th scope="col">Idea</th>'+waves.map(y=>'<th scope="col">'+y+'</th>').join('')+'</tr></thead><tbody>'+
     labels.map(([title,key])=>line(title,series('',key).map(r=>{
       const v=Number(r.per_100_paper_cases);
-      return '<span title="'+r.count+' out of '+r.n+'">'+v.toFixed(1)+'<i aria-hidden="true"><b style="width:'+v*5+'%"></b></i></span>';
+      return '<td title="'+r.count+' out of '+r.n+'"><div>'+v.toFixed(1)+'<i aria-hidden="true"><b style="width:'+v*5+'%"></b></i></div></td>';
     }))).join('')+
-    '<p>Bars run from 0 to 20 per 100. Ideas may overlap. Growth and sun earned credit. Appearance and location did not.</p>'+
-    '<p><strong>'+ (rule==='strict'?'Reject':'Accept')+' single words and references to aging or life.</strong> Under this rule, full-credit rates were '+series('full_credit').map(r=>pct(r.per_100_paper_cases)).join(' → ')+'.</p>';
+    '</tbody></table><div class="notes"><p>Bars run from 0 to 20 mentions per 100 pupils. One answer can include several ideas. Growth and sun earned credit. Appearance and location did not.</p>'+
+    '<p><b>'+ (rule==='strict'?'Strict scoring excludes':'Lenient scoring accepts')+' single words and references to aging or life.</b> The share earning full credit was '+series('full_credit').map(r=>pct(r.per_100_paper_cases)+' in '+r.wave).join(', ')+'.</p></div>';
   pressed($('lion').querySelector('.switch'),'rule',rule);
 }
 document.querySelectorAll('[data-rule]').forEach(b=>b.onclick=()=>terms(b.dataset.rule));
@@ -71,8 +75,9 @@ function selectNumber(k){
   const rows=data.equation.filter(r=>r.option===k).sort((a,b)=>a.cycle-b.cycle);
   const x=rows[0].response.split(' ')[0];
   $('blank').textContent=x;
-  $('math-bars').innerHTML='<strong>'+x+(rows[0].correct==='1'?' balances the equation.':' gives '+(Number(x)+6)+' on the right instead of 11.')+'</strong>'+
-    rows.map(r=>bar(r.cycle,Number(r.pct_valid))).join('')+'<div class="small" style="margin:14px 0 8px">Pupils who chose '+x+' · US grade 4</div>';
+  $('math-bars').innerHTML='<strong>Fourth graders who chose '+x+'</strong>'+
+    rows.map(r=>bar(r.cycle,Number(r.pct_valid))).join('')+'<p class="answer">'+
+    (rows[0].correct==='1'?'Both sides equal 11.':x+' + 6 gives '+(Number(x)+6)+' on the right. The left side equals 11.')+'</p>';
   pressed($('answers'),'num',k);
 }
 options.forEach(r=>{
@@ -87,7 +92,7 @@ const collections={
  catalogue:{
   filter:'Topic',all:'All topics',key:'domain',period:'Year label',allYears:'All periods',
   placeholder:'Try moon, fractions or dreams',
-  guide:'One row can be an observation, a response category or a comparison answer. Publication dates and inferred dates are marked.',
+  guide:'Rows include observations, response categories and comparison answers. Dates may refer to publication, fieldwork or an estimate.',
   year:r=>r.reference_year
  },
  trees:{
@@ -147,7 +152,7 @@ function record({r,y}){
     detail=['2003','2007','2011'].map(y=>meta(y,r['response_'+y]+' ('+pct(r['pct_valid_'+y])+')')).join('')+
        meta('Correct choice',key[key.correct])+meta('Limits',r.warning||'A leading wrong option alone does not establish why a pupil chose it.')+source(key.item_url,'Open released item');
   }
-  return '<details class="match"><summary><div class="year">'+esc(year)+'<small>'+esc(kind)+'</small></div><div><strong>'+esc(heading)+'</strong><small>'+esc(line)+'</small></div></summary><div class="extra">'+detail+'</div></details>';
+  return '<details class="match"><summary><span class="year">'+esc(year)+'<small>'+esc(kind)+'</small></span><span><strong>'+esc(heading)+'</strong><small>'+esc(line)+'</small></span></summary><div class="extra">'+detail+'</div></details>';
 }
 function showPage(){
   const start=page*perPage, n=filtered.length;
