@@ -32,25 +32,140 @@ function garden(){
 $('area').onchange=$('uncertain').onchange=garden;
 garden();
 
-const years={
-1961:['Nara City · Grade 1','The tree can’t walk.','Six of ten pupils who said no cited stillness or an inability to walk.','It grows.','Three of twelve pupils who said yes pointed to growth. Two others mentioned green leaves.','nara-Atree'],
-1992:['Nagano · Two preschool classes','The tree stays still.','Seven of 42 rejections mentioned stillness.','It gets bigger.','Growth appeared in 20 of 66 affirmative answers. Children could give several reasons.','nagano-5'],
-2003:['Autumn interviews · Older preschool class','Its leaves are turning brown.','One child saw browning and decay as signs that the azalea was dead.','Its leaves are turning red.','Two children saw the change to red as evidence that the tree was alive.','tachinami-5'],
-2014:['Saitama · Older kindergarten class','A tree can’t talk.','One child treated the absence of speech as evidence against life.','Silent things can be alive.','Another child challenged that rule. A third brought up withering.','saitama14-1'],
-2024:['Kobe · Older kindergarten class','It doesn’t move.','A child in a group discussion rejected the idea of a living tree because it stood still.','Its leaves fall.','Another child saw falling leaves as evidence of life. The school published two responses, with no class totals.','kobe24-1']
+// The year and source come from the field record. Each column pairs two
+// selected examples from the same group. The 2003 prompt allowed "dead".
+const studies = [
+  {
+    id: 'nara-Atree', place: 'Nara City', group: 'Grade 1',
+    no: ['It can’t walk.', 'Six of ten who said no mentioned stillness or being unable to walk.'],
+    yes: ['It grows.', 'Three of twelve who said yes cited growth. Two mentioned green leaves.']
+  },
+  {
+    id: 'nagano-5', place: 'Nagano', group: 'Two preschool classes',
+    no: ['It stays still.', 'Seven of 42 children who said no pointed to stillness.'],
+    yes: ['It gets bigger.', 'Twenty of 66 children who said yes cited growth. Children could give several reasons.']
+  },
+  {
+    id: 'tachinami-5', place: 'Autumn interviews', group: 'Older preschool class', dead: true,
+    no: ['Its leaves turn brown.', 'One child saw browning and decay as signs that the azalea was dead.'],
+    yes: ['Its leaves turn red.', 'Two children saw leaves changing to red as evidence of life.']
+  },
+  {
+    id: 'saitama14-1', place: 'Saitama', group: 'Older kindergarten class',
+    no: ['It can’t talk.', 'One child said a tree couldn’t be alive because it couldn’t speak.'],
+    yes: ['Silent things can be alive.', 'Another child challenged the idea that living things have to speak.']
+  },
+  {
+    id: 'kobe24-1', place: 'Kobe', group: 'Older kindergarten class',
+    no: ['It doesn’t move.', 'One child said a tree couldn’t be alive because it stood still.'],
+    yes: ['Its leaves fall.', 'Another child pointed to falling leaves. The school gave no class totals.']
+  }
+].map(study => {
+  const rows = data.reasons.filter(r => r.record_id === study.id);
+  return {...study, rows, year:rows[0].field_year, url:rows[0].url};
+});
+
+const selectors = [$('left-year'), $('right-year')];
+const narrow = matchMedia('(max-width: 1000px)');
+let chosenView;
+function voice(study, answer, detailed) {
+  const [text, context] = study[answer];
+  const yes = answer === 'yes';
+  const label = study.dead ? (yes ? 'Alive' : 'Dead') : (yes ? 'Yes' : 'No');
+  return '<td class="voice '+answer+'"><div class="side">'+label+
+    '<svg aria-hidden="true"><use href="#'+(yes?'sprig':'twig')+'"/></svg></div>'+
+    '<b>'+esc(text)+'</b>'+(detailed?'<p>'+esc(context)+'</p>':'')+'</td>';
+}
+function compareStudies() {
+  const mode = chosenView || (narrow.matches ? 'two' : 'all');
+  const pair = mode === 'two';
+  const visible = pair ? selectors.map(s => studies.find(x => x.year === s.value)) : studies;
+  const line = render => '<tr>'+visible.map(render).join('')+'</tr>';
+  for (const [i,select] of selectors.entries()) {
+    for(const opt of select.options) opt.disabled = opt.value === selectors[1-i].value;
+  }
+  pressed($('view-mode'),'view',mode);
+  $('year-picks').hidden = !pair;
+  $('scroll-tip').hidden = pair || !narrow.matches;
+  $('voices').className = pair ? 'two' : 'all';
+  $('voices').tabIndex = !pair && narrow.matches ? 0 : -1;
+  const sameStage = pair && visible.every(study => study.group === 'Older kindergarten class');
+  $('same-stage').hidden = sameStage;
+  $('voices').innerHTML =
+    '<table aria-labelledby="voice-caption"><thead>'+
+    line(s => '<th scope="col"><span class="study-year">'+s.year+'</span><span class="place">'+esc(s.place)+'</span><span class="group-name">'+esc(s.group)+'</span></th>')+
+    '</thead><tbody>'+line(s=>voice(s,'no',pair))+line(s=>voice(s,'yes',pair))+
+    '</tbody><tfoot>'+line(s=>'<td>'+source(s.url, s.year+' source')+'</td>')+'</tfoot></table>';
+  $('voices').scrollLeft=0;
+}
+selectors.forEach((s,i) => {
+  for (const study of studies) s.add(new Option(study.year, study.year));
+  s.value = (i ? studies.at(-1) : studies[0]).year;
+  s.onchange = compareStudies;
+});
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => {
+  chosenView = b.dataset.view;
+  compareStudies();
+});
+$('same-stage').onclick = () => {
+  chosenView = 'two';
+  selectors[0].value='2014';
+  selectors[1].value='2024';
+  compareStudies();
+  $('voice-caption').scrollIntoView({block:'start'});
+  selectors[0].focus({preventScroll:true});
 };
-function voices(y){
-  const [label,a,b,c,d,id]=years[y];
-  const r=data.reasons.find(r=>r.record_id===id);
-  const voice=(side,text,note,art)=>'<div class="voice"><div class="side"><span>'+side+'</span><svg aria-hidden="true"><use href="#'+art+'"/></svg></div><b>'+text+'</b><p>'+note+'</p></div>';
-  $('voices').innerHTML='<div class="v-title"><span>'+y+' · '+label+'</span>'+source(r.url,'Read the source')+'</div><div class="pair">'+voice(y==='2003'?'Dead':'No',a,b,'twig')+voice(y==='2003'?'Alive':'Yes',c,d,'sprig')+'</div>';
-  pressed($('dates'),'year',y);
+narrow.addEventListener('change', compareStudies);
+compareStudies();
+
+// Only include the two studies that count this reason within each judgment.
+// The other studies give examples or use a different denominator.
+function reasonPlot(theme,judgment,title) {
+  const rows = studies.flatMap(study => study.rows.filter(row =>
+    row.theme === theme && row.judgment === judgment && row.evidence === 'count among '+judgment));
+  const bars = rows.map(row => {
+    const value = 100 * Number(row.mentions) / Number(row.base);
+    return '<div class="reason-value"><span>'+row.field_year+'</span>'+
+      '<span class="reason-track" aria-hidden="true"><i style="width:'+value+'%"></i></span>'+
+      '<span class="fraction">'+row.mentions+' of '+row.base+'</span><b>'+pct(value)+'</b></div>';
+  }).join('');
+  return '<div class="reason-plot '+judgment+'"><h3>'+title+'</h3>'+bars+'</div>';
 }
-for(const year of Object.keys(years)){
-  const b=document.createElement('button'); b.dataset.year=year;b.textContent=year;
-  b.onclick=()=>voices(year);$('dates').append(b);
+$('reason-bars').innerHTML =
+  reasonPlot('movement','no','Stillness among “no” answers')+
+  reasonPlot('growth','yes','Growth among “yes” answers');
+
+// Leave the complete reference and BibTeX selectable without JavaScript.
+// Local browsers may open a .cff file as text even with a download attribute.
+if (location.protocol === 'file:') {
+  const cff = $('citation-file');
+  cff.removeAttribute('download');
+  cff.target = '_blank';
+  cff.rel = 'noopener';
+  cff.textContent = 'Open CFF ↗';
 }
-voices(1961);
+let feedbackTimer;
+for (const button of document.querySelectorAll('[data-copy]')) {
+  button.onclick = async () => {
+    const block = $(button.dataset.copy);
+    const bib = block.id === 'bibtex';
+    const value = bib ? block.textContent.trim() : block.textContent.trim().replace(/\s+/g,' ');
+    const status = $('copy-status');
+    clearTimeout(feedbackTimer);
+    try {
+      await navigator.clipboard.writeText(value);
+      status.textContent = (bib ? 'BibTeX' : 'Citation')+' copied.';
+      feedbackTimer = setTimeout(()=>{status.textContent='';},3500);
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(block);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Text selected. Use your device’s Copy command.';
+    }
+  };
+}
 
 function terms(rule){
   const sel=data.terms.filter(r=>r.scoring===rule);

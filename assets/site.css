@@ -212,7 +212,6 @@ nav a,
 .footline,
 .pages,
 .result-line,
-.v-title,
 .chart-head,
 footer div {
   display: flex;
@@ -222,7 +221,6 @@ header,
 .result-line,
 .footline,
 .pages,
-.v-title,
 .chart-head,
 footer .wrap {
   justify-content: space-between;
@@ -254,8 +252,7 @@ nav {
 nav a,
 .button,
 .switch button,
-.tabs button,
-.years button {
+.tabs button {
   border-radius: 5px;
   transition:
     background-color 0.15s,
@@ -273,7 +270,6 @@ nav a {
   padding: 14px 21px;
 }
 nav a:hover,
-.years button:hover,
 .tabs button:hover,
 .switch button:hover,
 .button.light:hover {
@@ -372,13 +368,11 @@ h1 svg {
 /* Charts */
 figure,
 .quiz,
-.years,
 .tabs {
   margin-top: var(--gap);
 }
 figure,
 .quiz,
-.years,
 .result-line,
 .pages {
   font-variant-numeric: tabular-nums;
@@ -499,8 +493,7 @@ select {
   text-wrap: pretty;
 }
 .sources,
-.footline,
-.v-title {
+.footline {
   font-size: 18px;
   gap: 24px;
   flex-wrap: wrap;
@@ -512,7 +505,6 @@ select {
 .sources a,
 .footline a,
 .source,
-.v-title a,
 .link {
   font-weight: 740;
   display: inline-flex;
@@ -527,8 +519,7 @@ select {
   margin-top: 26px;
   flex-wrap: nowrap;
 }
-.footline a,
-.v-title a {
+.footline a {
   color: var(--ink);
 }
 .footline > span,
@@ -536,47 +527,11 @@ select {
   max-width: 47em;
 }
 
-/* Classroom examples */
-.years {
-  display: flex;
-  justify-content: space-between;
-  position: relative;
-  isolation: isolate;
-}
-.years:before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  height: 2px;
-  background: var(--ink);
-  left: 0;
-  right: 0;
-  z-index: -1;
-}
-.years button {
-  font-size: 23px;
-  min-height: 54px;
-  padding: 9px 29px;
-  border: 2px solid var(--ink);
-  border-radius: 40px;
-}
 .switch button[aria-pressed="true"],
-.tabs button[aria-pressed="true"],
-.years button[aria-pressed="true"] {
+.tabs button[aria-pressed="true"] {
   background: var(--ink);
   color: white;
 }
-.v-title {
-  font-size: 23px;
-  font-weight: 745;
-  letter-spacing: -0.025em;
-  margin: 38px 0 20px;
-}
-.v-title a {
-  font-size: 18px;
-  letter-spacing: normal;
-}
-.pair,
 .quiz,
 .split,
 .notes {
@@ -584,37 +539,9 @@ select {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(26px, 3vw, 48px);
 }
-.voice,
 .problem {
   padding: clamp(32px, 3.32vw, 52px);
-  background-color: var(--peach);
   border-radius: 5px;
-}
-.voice + .voice {
-  background-color: var(--tea);
-}
-.side {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: var(--red);
-  font-size: 24px;
-  font-weight: 810;
-}
-.voice + .voice .side {
-  color: #066344;
-}
-.side svg {
-  width: 90px;
-  height: 65px;
-  margin-top: -12px;
-}
-.voice b {
-  display: block;
-  font-size: clamp(36px, 3.24vw, 50px);
-  line-height: 1.07;
-  letter-spacing: -0.021em;
-  margin: 20px 0;
 }
 .voice p,
 .problem p,
@@ -1094,13 +1021,6 @@ footer div {
   .bar b {
     font-size: 1.65em;
   }
-  .years button {
-    font-size: 20px;
-    padding: 11px 24px;
-  }
-  .v-title {
-    font-size: 21px;
-  }
   .tabs button {
     padding: 14px;
     font-size: 17px;
@@ -1203,9 +1123,6 @@ footer div {
     flex-wrap: wrap;
     gap: 14px;
   }
-  .v-title {
-    gap: 12px;
-  }
   #terms tr > :first-child {
     width: 24%;
   }
@@ -1303,7 +1220,6 @@ footer div {
   .footline,
   figcaption small,
   .sources,
-  .v-title a,
   .version,
   .link {
     font-size: 16px;
@@ -1316,36 +1232,9 @@ footer div {
   #math-bars strong {
     font-size: 26px;
   }
-  .v-title {
-    margin: 27px 0 18px;
-    flex-direction: column;
-    align-items: start;
-    gap: 6px;
-  }
-  .years button {
-    font-size: 18px;
-    padding: 9px 16px;
-    min-height: 46px;
-  }
-  .pair,
   .notes {
     grid-template-columns: 1fr;
     gap: 18px;
-  }
-  .voice {
-    padding: 28px 30px 32px;
-  }
-  .voice b {
-    margin: 9px 0 13px;
-    font-size: 34px;
-  }
-  .side {
-    font-size: 21px;
-  }
-  .side svg {
-    width: 69px;
-    height: 50px;
-    margin-top: -6px;
   }
   .voice p,
   .problem p,
@@ -1593,17 +1482,6 @@ footer div {
     font-size: 15px;
     margin-top: 14px;
   }
-  .years button {
-    font-size: 16px;
-    padding: 10px 11px;
-    min-height: 44px;
-  }
-  .voice {
-    padding: 22px 24px 28px;
-  }
-  .voice b {
-    font-size: 31px;
-  }
   .switch button {
     font-size: 16px;
     padding: 12px;
@@ -1713,10 +1591,6 @@ footer div {
     width: 17px;
     height: 17px;
   }
-  .years button {
-    font-size: 15px;
-    padding: 9px 8px;
-  }
   .switch {
     gap: 7px;
   }
@@ -1780,8 +1654,7 @@ footer div {
   nav a,
   .button,
   .switch button,
-  .tabs button,
-  .years button {
+  .tabs button {
     transition: none;
   }
 }
@@ -1790,7 +1663,6 @@ footer div {
   .actions,
   .link,
   #records,
-  .years,
   footer,
   .files,
   .source,
@@ -1821,13 +1693,8 @@ footer div {
   }
   .bar,
   #terms td,
-  .voice {
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
   .band,
   .quiz,
-  .pair,
   table,
   .faq details {
     break-inside: avoid;
@@ -1835,5 +1702,448 @@ footer div {
   h2,
   figcaption {
     break-after: avoid;
+  }
+}
+
+/* The columns line up corresponding judgments, even when text wraps. */
+.reasons {
+  --gutter: clamp(12px, 1.1vw, 18px);
+}
+.reasons .chart-head {
+  align-items: center;
+  padding-bottom: 22px;
+}
+#voice-caption {
+  scroll-margin-top: 28px;
+}
+#view-mode button {
+  border: 2px solid var(--ink);
+}
+.year-picks:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gutter);
+}
+.year-picks select {
+  font-size: 24px;
+  font-weight: 780;
+  height: 58px;
+  border-color: var(--ink);
+}
+#voices {
+  margin-inline: calc(-1 * var(--gutter));
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+}
+#voices table {
+  table-layout: fixed;
+  width: 100%;
+  text-align: left;
+  border-spacing: var(--gutter) 12px;
+}
+#voices th,
+#voices td {
+  padding: 0;
+  vertical-align: top;
+}
+#voices th {
+  padding-block: 12px 5px;
+  line-height: 1.25;
+  border-top: 2px solid var(--ink);
+  scroll-snap-align: start;
+  scroll-margin-inline: var(--gutter);
+}
+#voices th span {
+  display: block;
+}
+#voices .study-year {
+  font-size: clamp(33px, 3.1vw, 46px);
+  font-weight: 840;
+  letter-spacing: -0.05em;
+}
+#voices .place {
+  margin: 5px 0 2px;
+  font-size: clamp(17px, 1.38vw, 21px);
+  letter-spacing: -0.02em;
+  font-weight: 760;
+}
+#voices .group-name {
+  font-size: clamp(16px, 1.18vw, 18px);
+  font-weight: 490;
+  color: var(--muted);
+}
+#voices.two th {
+  border: 0;
+  padding-top: 0;
+}
+#voices.two .study-year {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: max-content;
+  overflow: hidden;
+}
+#voices .voice {
+  background-color: var(--peach);
+  border-radius: 5px;
+  padding: clamp(16px, 1.55vw, 24px);
+}
+#voices .yes {
+  background-color: var(--tea);
+}
+.voice .side {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #a12f0d;
+  font-weight: 810;
+  font-size: 19px;
+}
+.yes .side {
+  color: #066344;
+}
+.side svg {
+  width: 46px;
+  height: 34px;
+}
+.voice b {
+  display: block;
+  font-size: clamp(24px, 1.98vw, 31px);
+  line-height: 1.13;
+  margin: 15px 0 8px;
+  text-wrap: pretty;
+}
+#voices.two .voice {
+  padding: clamp(22px, 2.7vw, 42px);
+}
+.two .voice b {
+  font-size: clamp(30px, 2.8vw, 42px);
+  margin: 16px 0;
+}
+.two .side {
+  font-size: 22px;
+}
+.two .side svg {
+  width: 68px;
+  height: 50px;
+}
+#voices tfoot a {
+  display: inline-block;
+  font-size: 17px;
+  font-weight: 690;
+  padding-block: 4px;
+}
+.reasons .footline {
+  margin-top: 12px;
+  align-items: baseline;
+}
+#same-stage {
+  color: var(--ink);
+}
+#same-stage[hidden] {
+  display: none;
+}
+#reason-counts {
+  margin-top: clamp(60px, 6.4vw, 104px);
+}
+#reason-counts figcaption {
+  font-size: clamp(31px, 3.16vw, 47px);
+}
+#reason-counts p {
+  font-size: clamp(20px, 1.63vw, 25px);
+  margin-top: 18px;
+  max-width: 39em;
+}
+.count-grid,
+.citations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 70px);
+  margin-block: 36px 26px;
+}
+.reason-plot {
+  border-block: 2px solid var(--ink);
+  padding: 23px 0 28px;
+}
+.reason-plot h3,
+.citations h3 {
+  font-size: clamp(23px, 1.9vw, 30px);
+  font-weight: 775;
+  letter-spacing: -0.028em;
+  line-height: 1.21;
+  margin: 0 0 24px;
+}
+.reason-value {
+  display: grid;
+  grid-template-columns: 2.6em 1fr 4.4em 4.45em;
+  gap: 10px;
+  align-items: center;
+  line-height: 1.2;
+  font-size: clamp(18px, 1.38vw, 21px);
+  font-weight: 720;
+}
+.reason-value + .reason-value {
+  margin-top: 18px;
+}
+.reason-value .fraction {
+  color: var(--muted);
+  font-size: 0.93em;
+  font-weight: 560;
+  text-align: right;
+}
+.reason-value b {
+  font-size: 1.48em;
+  text-align: right;
+  letter-spacing: -0.035em;
+}
+.reason-track {
+  background: #ffe9da;
+  height: 1.3em;
+}
+.reason-track i {
+  display: block;
+  height: 100%;
+  background: var(--red);
+}
+.yes .reason-track {
+  background: #dfede6;
+}
+.yes .reason-track i {
+  background: var(--green);
+}
+
+/* Embedded citation */
+#cite > p {
+  max-width: 40em;
+}
+.citations {
+  margin-block: var(--gap) 0;
+}
+.citations > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  border-top: 2px solid var(--ink);
+  padding-top: 25px;
+}
+#reference {
+  font-size: clamp(20px, 1.58vw, 24px);
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  max-width: 100%;
+}
+#reference cite {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 540;
+}
+#bibtex {
+  padding: 20px 22px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  width: 100%;
+  background: var(--tea);
+  font:
+    16px/1.52 ui-monospace,
+    Consolas,
+    monospace;
+  margin: 0;
+  border-radius: 5px;
+}
+.copy-action {
+  display: flex;
+  gap: 17px 25px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 26px;
+}
+.copy-action .button {
+  font-size: 18px;
+  gap: 18px;
+  padding: 14px 20px;
+  min-height: 52px;
+}
+.copy-action a {
+  font-size: 17px;
+  font-weight: 700;
+}
+#copy-status {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  max-width: 92%;
+  width: max-content;
+  box-shadow: 0 5px 22px #0a322729;
+  border-radius: 5px;
+  background: var(--ink);
+  color: white;
+  font-size: 17px;
+  font-weight: 690;
+}
+#copy-status:not(:empty) {
+  padding: 13px 22px;
+}
+
+@media (max-width: 1000px) {
+  #voices.all table {
+    min-width: 1030px;
+  }
+  #voices.all {
+    padding-bottom: 6px;
+  }
+  #scroll-tip {
+    margin-bottom: 6px;
+  }
+  .count-grid,
+  .citations {
+    grid-template-columns: 1fr;
+  }
+  .reason-plot {
+    padding-block: 20px 25px;
+  }
+  .reason-plot:first-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .reason-plot h3 {
+    margin-bottom: 18px;
+  }
+  .citations {
+    gap: 38px;
+  }
+}
+@media (max-width: 760px) {
+  .reasons .chart-head {
+    align-items: start;
+  }
+  .reasons {
+    --gutter: 10px;
+  }
+  .year-picks select {
+    font-size: 21px;
+    height: 48px;
+    padding-left: 12px;
+  }
+  #voices.two .voice {
+    padding: 18px;
+  }
+  .two .voice b {
+    font-size: 26px;
+  }
+  .two .side {
+    font-size: 18px;
+  }
+  .two .side svg {
+    width: 45px;
+    height: 33px;
+  }
+  #voices .group-name {
+    font-size: 15px;
+  }
+  #voices tfoot a {
+    font-size: 16px;
+  }
+  .reasons .footline {
+    gap: 6px;
+  }
+  #reason-counts figcaption {
+    font-size: 29px;
+  }
+  .count-grid {
+    margin-block: 25px 22px;
+  }
+  .citations h3 {
+    margin-bottom: 16px;
+  }
+  #bibtex {
+    font-size: 15px;
+    padding: 16px;
+  }
+}
+@media (max-width: 550px) {
+  #voices table {
+    border-spacing: var(--gutter) 9px;
+  }
+  #voices.all table {
+    min-width: 915px;
+  }
+  #voices.two .voice {
+    padding: 15px 12px;
+  }
+  .two .voice b {
+    font-size: clamp(20px, 5.45vw, 26px);
+    margin: 10px 0;
+  }
+  #voices .voice p {
+    font-size: 16px;
+    line-height: 1.37;
+  }
+  .two .side svg {
+    width: 34px;
+    height: 25px;
+  }
+  #voices tfoot a {
+    font-size: 15px;
+  }
+  #reason-counts p {
+    font-size: 18px;
+  }
+  .reason-value {
+    grid-template-columns: 2.55em 1fr 4.3em 4.2em;
+    gap: 6px;
+    font-size: 16px;
+  }
+  .reason-value b {
+    font-size: 1.35em;
+  }
+  .reason-plot h3 {
+    font-size: 20px;
+  }
+  .copy-action .button {
+    font-size: 16px;
+    gap: 9px;
+    padding: 12px 15px;
+  }
+  .copy-action a {
+    font-size: 16px;
+  }
+  .copy-action {
+    gap: 12px 17px;
+  }
+  #reference {
+    font-size: 19px;
+  }
+}
+@media print {
+  #view-mode,
+  .year-picks,
+  #scroll-tip,
+  .copy-action,
+  #copy-status {
+    display: none !important;
+  }
+  #voices.all table {
+    min-width: 0;
+  }
+  #voices.two .study-year {
+    position: static;
+    clip-path: none;
+    height: auto;
+    width: auto;
+  }
+  #voices .voice {
+    padding: 10px;
+  }
+  #voices .voice b {
+    font-size: 18px;
+  }
+  .side svg {
+    display: none;
+  }
+  .reason-track {
+    print-color-adjust: exact;
   }
 }

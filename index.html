@@ -8,6 +8,10 @@
       name="description"
       content="Explore children's explanations across more than two centuries. Compare repeated questions, trace original sources and download the historical dataset."
     />
+    <meta name="citation_title" content="Student Misconceptions: Children's Ideas Over Time, 1781–2025" />
+    <meta name="citation_author" content="Walton, Devan" />
+    <meta name="citation_publication_date" content="2026/12/17" />
+    <meta name="citation_publisher" content="GitHub" />
     <meta name="theme-color" content="#d7f4a3" />
     <link rel="canonical" href="https://devanwaltonai-blip.github.io/student-misconceptions/" />
     <meta property="og:title" content="Is a tree alive? Student Misconceptions, 1781–2025" />
@@ -35,14 +39,18 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="assets/site.css?v=2" />
+    <link rel="stylesheet" href="assets/site.css?v=3" />
     <script defer src="assets/data.js"></script>
-    <script defer src="assets/site.js?v=2"></script>
+    <script defer src="assets/site.js?v=3"></script>
   </head>
   <body>
     <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
       <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v16m-7-7 7 7 7-7" /></symbol>
       <symbol id="get" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5" /></symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M15 4V3H5Q3 3 3 5V15H4" />
+      </symbol>
       <symbol id="find" viewBox="0 0 24 24">
         <circle cx="10" cy="10" r="7" />
         <path d="m15 15 6 6" />
@@ -152,6 +160,9 @@
             </div>
             <div id="bars" aria-live="polite"></div>
             <div class="sources">
+              <a href="#explanations"
+                >Compare explanations <svg aria-hidden="true"><use href="#down" /></svg
+              ></a>
               <a href="data/plant_garden_match.csv" download
                 >Download comparison <svg><use href="#get" /></svg></a
               ><a href="https://luke.repo.nii.ac.jp/record/351/files/20010302160814954708003.pdf#page=15"
@@ -163,22 +174,61 @@
           </figure>
         </div>
       </section>
-      <section class="wrap section reasons" aria-labelledby="why">
-        <h2 id="why">What made a tree seem alive?</h2>
+      <section class="wrap section reasons" id="explanations" aria-labelledby="why">
+        <h2 id="why">Why did children say yes or no?</h2>
         <p>
-          For some children, a tree standing still meant it couldn’t be alive. Others pointed to growth or
-          falling leaves. Pick a year to see how children in Japan explained their answers.
+          In both 1961 and 2024, children in Japan argued that a tree couldn’t be alive because it stood still.
+          Children who said yes pointed to growth in 1961 and falling leaves in 2024.
         </p>
-        <div class="years" id="dates" role="group" aria-label="Choose a study year"></div>
-        <div id="voices" aria-live="polite"></div>
-        <div class="small footline">
-          <span
-            >These English paraphrases from separate studies show which ideas recurred. The studies can’t tell
-            us how common each idea was over time.</span
-          ><a href="data/plant_japan_reasons.csv" download
-            >All 41 records <svg><use href="#get" /></svg
-          ></a>
-        </div>
+        <figure aria-labelledby="voice-caption">
+          <div class="chart-head">
+            <figcaption id="voice-caption">
+              Is the tree alive?
+              <small>Selected explanations, paraphrased in English</small>
+            </figcaption>
+            <div class="switch" id="view-mode" role="group" aria-label="Choose a comparison">
+              <button type="button" aria-controls="voices" data-view="all" aria-pressed="true">
+                All five years
+              </button>
+              <button type="button" aria-controls="voices" data-view="two" aria-pressed="false">
+                Compare two
+              </button>
+            </div>
+          </div>
+          <div class="year-picks" id="year-picks" hidden>
+            <label>Left year<select id="left-year" aria-controls="voices"></select></label>
+            <label>Right year<select id="right-year" aria-controls="voices"></select></label>
+          </div>
+          <p id="scroll-tip" class="small" hidden>Scroll across to see all five years →</p>
+          <div id="voices" role="region" aria-label="Tree explanations by year" aria-live="polite"></div>
+          <div class="footline">
+            <span
+              >The 1977 and 2000 surveys don’t give comparable reasons. These examples come from five other
+              studies with different age groups and prompts. In 2003, children judged whether an azalea was
+              alive or dead.</span
+            >
+            <button type="button" id="same-stage" class="link">
+              Compare older kindergartners <svg aria-hidden="true"><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </figure>
+        <figure id="reason-counts" aria-labelledby="count-title">
+          <figcaption id="count-title">How often did children mention stillness or growth?</figcaption>
+          <p>
+            Two studies counted these ideas separately for each answer. In 1961, Nara first graders heard the
+            word “tree”. In 1992, Nagano preschoolers saw a picture of one.
+          </p>
+          <div class="count-grid" id="reason-bars"></div>
+          <div class="footline">
+            <span
+              >Each bar shows a share of the children who gave that answer. Children in Nagano could give
+              several reasons. These samples can’t establish a trend across Japan.</span
+            >
+            <a href="data/plant_japan_reasons.csv" download
+              >All 41 records <svg aria-hidden="true"><use href="#get" /></svg
+            ></a>
+          </div>
+        </figure>
       </section>
       <section class="tint section" aria-labelledby="lion-title">
         <div class="wrap">
@@ -348,11 +398,55 @@
             ><a href="data/plant_tree_history.csv" download>Tree studies <small>155 rows · CSV ↓</small></a
             ><a href="data/plant_japan_age10.csv" download>Age ten in Japan <small>5 cycles · CSV ↓</small></a
             ><a href="data/timss_leaders.csv" download>Leading wrong answers <small>793 rows · CSV ↓</small></a>
+            <a href="#cite">Cite the dataset <small>Reference &amp; BibTeX ↓</small></a>
             <a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/CODEBOOK.md"
               >Codebook and file guide <small>All 42 tables ↗</small></a
             >
           </div>
         </div>
+      </section>
+      <section class="wrap section" id="cite" aria-labelledby="cite-title">
+        <h2 id="cite-title">Cite the dataset.</h2>
+        <p>When using a specific finding, please also cite the original study listed in the record.</p>
+        <div class="citations">
+          <div>
+            <h3>Reference</h3>
+            <p id="reference">
+              Walton, D. (2026).
+              <cite>Student Misconceptions: Children's Ideas Over Time, 1781–2025</cite> (Version 1.0.0) [Data
+              set]. GitHub.
+              <a href="https://github.com/devanwaltonai-blip/student-misconceptions/releases/tag/v1.0.0"
+                >https://github.com/devanwaltonai-blip/student-misconceptions/releases/tag/v1.0.0</a
+              >
+            </p>
+            <div class="copy-action">
+              <button class="button" data-copy="reference" type="button">
+                Copy citation <svg aria-hidden="true"><use href="#copy" /></svg>
+              </button>
+              <a id="citation-file" href="CITATION.cff" download
+                >Download CFF <svg aria-hidden="true"><use href="#get" /></svg
+              ></a>
+            </div>
+          </div>
+          <div>
+            <h3>BibTeX</h3>
+            <pre id="bibtex">
+@dataset{walton2026misconceptions,
+  author = {Walton, Devan},
+  title = {{Student Misconceptions: Children's Ideas Over Time, 1781--2025}},
+  year = {2026},
+  version = {1.0.0},
+  publisher = {GitHub},
+  url = {https://github.com/devanwaltonai-blip/student-misconceptions/releases/tag/v1.0.0}
+}</pre>
+            <div class="copy-action">
+              <button class="button" data-copy="bibtex" type="button">
+                Copy BibTeX <svg aria-hidden="true"><use href="#copy" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="copy-status" role="status"></div>
       </section>
     </main>
     <footer class="paper">
@@ -363,9 +457,7 @@
         </div>
         <div>
           <a href="https://github.com/devanwaltonai-blip/student-misconceptions">GitHub ↗</a
-          ><a href="https://github.com/devanwaltonai-blip/student-misconceptions/blob/main/CITATION.cff"
-            >Cite the dataset</a
-          ><a href="#top">Back to top ↑</a>
+          ><a href="#cite">Cite the dataset</a><a href="#top">Back to top ↑</a>
         </div>
       </div>
     </footer>
